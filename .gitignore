@@ -17,3 +17,4 @@ web/dist/
 .env.*
 !.env.example
 /docs/evidence/s08/
+/docs/evidence/s09/latest/

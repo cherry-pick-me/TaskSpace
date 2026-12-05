@@ -1,5 +1,7 @@
 # TaskSpace
 
+[S09: результаты SAST и проверки секретов](docs/S09_SECURITY_SCAN.md).
+
 - [Паспорт проекта](PROJECT.md)
 - [Требования безопасности](security-requirements.md)
 - [Модель угроз](threat-model.md)
