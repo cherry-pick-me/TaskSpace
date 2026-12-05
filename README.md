@@ -1,5 +1,7 @@
 # TaskSpace
 
+[Результаты S11: зависимости и контейнерный образ](docs/S11_DEPENDENCY_SCAN.md).
+
 - [Паспорт проекта](PROJECT.md)
 - [Требования безопасности](security-requirements.md)
 - [Модель угроз](threat-model.md)

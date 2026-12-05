@@ -6,7 +6,7 @@ RUN dotnet restore src/TaskSpace.Api/TaskSpace.Api.csproj --locked-mode
 COPY src/TaskSpace.Api/ src/TaskSpace.Api/
 RUN dotnet publish src/TaskSpace.Api/TaskSpace.Api.csproj --configuration Release --no-restore --output /app -p:UseAppHost=false
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0.12@sha256:222759b391a1aaf241166672c8f99b2d4ada452e7b5319f3c6e8f265a37b5ad4 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:10.0.15@sha256:446dbac5f41166b69462c29c109999b5bfc893993c4fe112cfe4a25e953272c5 AS runtime
 WORKDIR /app
 # Urls переопределяет локальный адрес из appsettings.json.
 ENV URLS=http://0.0.0.0:8080
