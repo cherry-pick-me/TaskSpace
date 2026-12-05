@@ -1,0 +1,5229 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.2"
+  },
+  "ReportID": "01a247af-a813-727a-9b17-cc217e5bc136",
+  "CreatedAt": "2026-12-05T19:30:23.891163555Z",
+  "ArtifactName": "/src",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "src/TaskSpace.Api/packages.lock.json",
+      "Class": "lang-pkgs",
+      "Type": "nuget",
+      "Packages": [
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Sqlite@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Sqlite",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Sqlite@10.0.12",
+            "UID": "97a3910b606b9a71"
+          },
+          "Version": "10.0.12",
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Sqlite.Core@10.0.12",
+            "Microsoft.Extensions.DependencyModel@10.0.12",
+            "SQLitePCLRaw.bundle_e_sqlite3@2.1.12",
+            "SQLitePCLRaw.core@2.1.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 5,
+              "EndLine": 16
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Data.Sqlite.Core@10.0.12",
+          "Name": "Microsoft.Data.Sqlite.Core",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.12",
+            "UID": "9af525da7249d473"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "SQLitePCLRaw.core@2.1.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 17,
+              "EndLine": 24
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore@10.0.12",
+            "UID": "3d076743d3107439"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Abstractions@10.0.12",
+            "Microsoft.EntityFrameworkCore.Analyzers@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 25,
+              "EndLine": 33
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Abstractions@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Abstractions@10.0.12",
+            "UID": "32516e0c73eaaacf"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 34,
+              "EndLine": 38
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Analyzers@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Analyzers",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Analyzers@10.0.12",
+            "UID": "3ae7aac7e0b8d791"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 39,
+              "EndLine": 43
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Relational@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Relational",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Relational@10.0.12",
+            "UID": "cc3ceb77552bf57c"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 44,
+              "EndLine": 51
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Sqlite.Core@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Sqlite.Core",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Sqlite.Core@10.0.12",
+            "UID": "bfbffa107b9d95c"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Relational@10.0.12",
+            "Microsoft.Extensions.DependencyModel@10.0.12",
+            "SQLitePCLRaw.core@2.1.12",
+            "Microsoft.Data.Sqlite.Core@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 52,
+              "EndLine": 62
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.DependencyModel@10.0.12",
+          "Name": "Microsoft.Extensions.DependencyModel",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.DependencyModel@10.0.12",
+            "UID": "e2ed221165bd6b4b"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 63,
+              "EndLine": 67
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "SQLitePCLRaw.bundle_e_sqlite3@2.1.12",
+          "Name": "SQLitePCLRaw.bundle_e_sqlite3",
+          "Identifier": {
+            "PURL": "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.12",
+            "UID": "c54013ef87958b1"
+          },
+          "Version": "2.1.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "SQLitePCLRaw.lib.e_sqlite3@2.1.12",
+            "SQLitePCLRaw.provider.e_sqlite3@2.1.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 68,
+              "EndLine": 76
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "SQLitePCLRaw.core@2.1.12",
+          "Name": "SQLitePCLRaw.core",
+          "Identifier": {
+            "PURL": "pkg:nuget/SQLitePCLRaw.core@2.1.12",
+            "UID": "9b91d2f4e50b1a65"
+          },
+          "Version": "2.1.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 77,
+              "EndLine": 81
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "SQLitePCLRaw.lib.e_sqlite3@2.1.12",
+          "Name": "SQLitePCLRaw.lib.e_sqlite3",
+          "Identifier": {
+            "PURL": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.12",
+            "UID": "94a0b221a71358b6"
+          },
+          "Version": "2.1.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 82,
+              "EndLine": 86
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "SQLitePCLRaw.provider.e_sqlite3@2.1.12",
+          "Name": "SQLitePCLRaw.provider.e_sqlite3",
+          "Identifier": {
+            "PURL": "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.12",
+            "UID": "4c72b0cd272d5473"
+          },
+          "Version": "2.1.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "SQLitePCLRaw.core@2.1.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 87,
+              "EndLine": 94
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        }
+      ]
+    },
+    {
+      "Target": "tests/TaskSpace.Api.Tests/packages.lock.json",
+      "Class": "lang-pkgs",
+      "Type": "nuget",
+      "Packages": [
+        {
+          "ID": "Microsoft.AspNetCore.Mvc.Testing@10.0.12",
+          "Name": "Microsoft.AspNetCore.Mvc.Testing",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.AspNetCore.Mvc.Testing@10.0.12",
+            "UID": "55a3f118ac06901a"
+          },
+          "Version": "10.0.12",
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.AspNetCore.TestHost@10.0.12",
+            "Microsoft.Extensions.DependencyModel@10.0.12",
+            "Microsoft.Extensions.Hosting@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 5,
+              "EndLine": 15
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.NET.Test.Sdk@18.10.1",
+          "Name": "Microsoft.NET.Test.Sdk",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.NET.Test.Sdk@18.10.1",
+            "UID": "c2e7e2867ec071ee"
+          },
+          "Version": "18.10.1",
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.CodeCoverage@18.10.1",
+            "Microsoft.TestPlatform.TestHost@18.10.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 16,
+              "EndLine": 25
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit@2.9.3",
+          "Name": "xunit",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit@2.9.3",
+            "UID": "1da11d82b901de14"
+          },
+          "Version": "2.9.3",
+          "Relationship": "direct",
+          "DependsOn": [
+            "xunit.analyzers@1.18.0",
+            "xunit.assert@2.9.3",
+            "xunit.core@2.9.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 26,
+              "EndLine": 36
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.runner.visualstudio@4.0.0",
+          "Name": "xunit.runner.visualstudio",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.runner.visualstudio@4.0.0",
+            "UID": "a15d4d3fb5fb5206"
+          },
+          "Version": "4.0.0",
+          "Relationship": "direct",
+          "Locations": [
+            {
+              "StartLine": 37,
+              "EndLine": 42
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.AspNetCore.TestHost@10.0.12",
+          "Name": "Microsoft.AspNetCore.TestHost",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.AspNetCore.TestHost@10.0.12",
+            "UID": "60be3660989693a5"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 43,
+              "EndLine": 47
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.CodeCoverage@18.10.1",
+          "Name": "Microsoft.CodeCoverage",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.CodeCoverage@18.10.1",
+            "UID": "3ab9b534178d5602"
+          },
+          "Version": "18.10.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 48,
+              "EndLine": 52
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Data.Sqlite.Core@10.0.12",
+          "Name": "Microsoft.Data.Sqlite.Core",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.12",
+            "UID": "f450b0648beb1198"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "SQLitePCLRaw.core@2.1.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 53,
+              "EndLine": 60
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore@10.0.12",
+            "UID": "d5b7a607b133a3f8"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Abstractions@10.0.12",
+            "Microsoft.EntityFrameworkCore.Analyzers@10.0.12",
+            "Microsoft.Extensions.Caching.Memory@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 61,
+              "EndLine": 71
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Abstractions@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Abstractions@10.0.12",
+            "UID": "223e49ed964c48d4"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 72,
+              "EndLine": 76
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Analyzers@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Analyzers",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Analyzers@10.0.12",
+            "UID": "802193af1619b3b6"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 77,
+              "EndLine": 81
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Relational@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Relational",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Relational@10.0.12",
+            "UID": "4d88fbae71439011"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@10.0.12",
+            "Microsoft.Extensions.Caching.Memory@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 82,
+              "EndLine": 92
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Sqlite@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Sqlite",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Sqlite@10.0.12",
+            "UID": "f1bb1367e7c2e7ea"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.DependencyModel@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12",
+            "SQLitePCLRaw.bundle_e_sqlite3@2.1.12",
+            "SQLitePCLRaw.core@2.1.12",
+            "Microsoft.EntityFrameworkCore.Sqlite.Core@10.0.12",
+            "Microsoft.Extensions.Caching.Memory@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 93,
+              "EndLine": 106
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Sqlite.Core@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Sqlite.Core",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Sqlite.Core@10.0.12",
+            "UID": "858f35cd3ab16880"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Relational@10.0.12",
+            "Microsoft.Extensions.Caching.Memory@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.DependencyModel@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12",
+            "SQLitePCLRaw.core@2.1.12",
+            "Microsoft.Data.Sqlite.Core@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 107,
+              "EndLine": 120
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Caching.Abstractions@10.0.12",
+          "Name": "Microsoft.Extensions.Caching.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Caching.Abstractions@10.0.12",
+            "UID": "76e67a93dfb11cc6"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Primitives@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 121,
+              "EndLine": 128
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Caching.Memory@10.0.12",
+          "Name": "Microsoft.Extensions.Caching.Memory",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Caching.Memory@10.0.12",
+            "UID": "5d31d02b2b473d25"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Caching.Abstractions@10.0.12",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12",
+            "Microsoft.Extensions.Options@10.0.12",
+            "Microsoft.Extensions.Primitives@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 129,
+              "EndLine": 140
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration@10.0.12",
+          "Name": "Microsoft.Extensions.Configuration",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration@10.0.12",
+            "UID": "77323390d808f70f"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.Primitives@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 141,
+              "EndLine": 149
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+          "Name": "Microsoft.Extensions.Configuration.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "UID": "90318fc695feaa8a"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Primitives@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 150,
+              "EndLine": 157
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.Binder@10.0.12",
+          "Name": "Microsoft.Extensions.Configuration.Binder",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.Binder@10.0.12",
+            "UID": "60d209c703168555"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 158,
+              "EndLine": 166
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.CommandLine@10.0.12",
+          "Name": "Microsoft.Extensions.Configuration.CommandLine",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.CommandLine@10.0.12",
+            "UID": "1d861a76b170b9d0"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 167,
+              "EndLine": 175
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.EnvironmentVariables@10.0.12",
+          "Name": "Microsoft.Extensions.Configuration.EnvironmentVariables",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.EnvironmentVariables@10.0.12",
+            "UID": "df419031aff6c2ab"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 176,
+              "EndLine": 184
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.FileExtensions@10.0.12",
+          "Name": "Microsoft.Extensions.Configuration.FileExtensions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.FileExtensions@10.0.12",
+            "UID": "e329de3735dbb8ea"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.12",
+            "Microsoft.Extensions.FileProviders.Physical@10.0.12",
+            "Microsoft.Extensions.Primitives@10.0.12",
+            "Microsoft.Extensions.Configuration@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 185,
+              "EndLine": 196
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.Json@10.0.12",
+          "Name": "Microsoft.Extensions.Configuration.Json",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.Json@10.0.12",
+            "UID": "ad173676e9ff9e39"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.Configuration.FileExtensions@10.0.12",
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 197,
+              "EndLine": 207
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.UserSecrets@10.0.12",
+          "Name": "Microsoft.Extensions.Configuration.UserSecrets",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.UserSecrets@10.0.12",
+            "UID": "9e37fe1569f1da8d"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.Configuration.Json@10.0.12",
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.12",
+            "Microsoft.Extensions.FileProviders.Physical@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 208,
+              "EndLine": 218
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.DependencyInjection@10.0.12",
+          "Name": "Microsoft.Extensions.DependencyInjection",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.12",
+            "UID": "50f72228ccebcf67"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 219,
+              "EndLine": 226
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+          "Name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "UID": "81b414c78be98d03"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 227,
+              "EndLine": 231
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.DependencyModel@10.0.12",
+          "Name": "Microsoft.Extensions.DependencyModel",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.DependencyModel@10.0.12",
+            "UID": "e9b523662e5b6d8d"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 232,
+              "EndLine": 236
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Diagnostics@10.0.12",
+          "Name": "Microsoft.Extensions.Diagnostics",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Diagnostics@10.0.12",
+            "UID": "40fef43f22a47643"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration@10.0.12",
+            "Microsoft.Extensions.Diagnostics.Abstractions@10.0.12",
+            "Microsoft.Extensions.Options.ConfigurationExtensions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 237,
+              "EndLine": 246
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Diagnostics.Abstractions@10.0.12",
+          "Name": "Microsoft.Extensions.Diagnostics.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Diagnostics.Abstractions@10.0.12",
+            "UID": "731ac5258814e056"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Options@10.0.12",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 247,
+              "EndLine": 255
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.FileProviders.Abstractions@10.0.12",
+          "Name": "Microsoft.Extensions.FileProviders.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.FileProviders.Abstractions@10.0.12",
+            "UID": "94f684634f506bf2"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Primitives@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 256,
+              "EndLine": 263
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.FileProviders.Physical@10.0.12",
+          "Name": "Microsoft.Extensions.FileProviders.Physical",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.FileProviders.Physical@10.0.12",
+            "UID": "ebb6158cd62834eb"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.12",
+            "Microsoft.Extensions.FileSystemGlobbing@10.0.12",
+            "Microsoft.Extensions.Primitives@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 264,
+              "EndLine": 273
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.FileSystemGlobbing@10.0.12",
+          "Name": "Microsoft.Extensions.FileSystemGlobbing",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.FileSystemGlobbing@10.0.12",
+            "UID": "e1677e33cbd80250"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 274,
+              "EndLine": 278
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Hosting@10.0.12",
+          "Name": "Microsoft.Extensions.Hosting",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Hosting@10.0.12",
+            "UID": "755eed81b5519ace"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Options@10.0.12",
+            "Microsoft.Extensions.Configuration.EnvironmentVariables@10.0.12",
+            "Microsoft.Extensions.Configuration.FileExtensions@10.0.12",
+            "Microsoft.Extensions.Configuration.UserSecrets@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12",
+            "Microsoft.Extensions.Logging.Console@10.0.12",
+            "Microsoft.Extensions.Logging.Debug@10.0.12",
+            "Microsoft.Extensions.Logging.EventLog@10.0.12",
+            "Microsoft.Extensions.Configuration.Binder@10.0.12",
+            "Microsoft.Extensions.DependencyInjection@10.0.12",
+            "Microsoft.Extensions.Configuration.CommandLine@10.0.12",
+            "Microsoft.Extensions.Configuration.Json@10.0.12",
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging.Configuration@10.0.12",
+            "Microsoft.Extensions.Logging.EventSource@10.0.12",
+            "Microsoft.Extensions.Configuration@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Diagnostics@10.0.12",
+            "Microsoft.Extensions.FileProviders.Physical@10.0.12",
+            "Microsoft.Extensions.Hosting.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 279,
+              "EndLine": 307
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Hosting.Abstractions@10.0.12",
+          "Name": "Microsoft.Extensions.Hosting.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Hosting.Abstractions@10.0.12",
+            "UID": "28a32fc689ec4f72"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Diagnostics.Abstractions@10.0.12",
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 308,
+              "EndLine": 319
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging@10.0.12",
+          "Name": "Microsoft.Extensions.Logging",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging@10.0.12",
+            "UID": "e99af49088cb6111"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection@10.0.12",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12",
+            "Microsoft.Extensions.Options@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 320,
+              "EndLine": 329
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.Abstractions@10.0.12",
+          "Name": "Microsoft.Extensions.Logging.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.12",
+            "UID": "52a894a2382736d5"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 330,
+              "EndLine": 337
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.Configuration@10.0.12",
+          "Name": "Microsoft.Extensions.Logging.Configuration",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.Configuration@10.0.12",
+            "UID": "8279e3a4dc5c14cb"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration.Binder@10.0.12",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12",
+            "Microsoft.Extensions.Options@10.0.12",
+            "Microsoft.Extensions.Options.ConfigurationExtensions@10.0.12",
+            "Microsoft.Extensions.Configuration@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 338,
+              "EndLine": 352
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.Console@10.0.12",
+          "Name": "Microsoft.Extensions.Logging.Console",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.Console@10.0.12",
+            "UID": "39466a41fb1e27f8"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging.Configuration@10.0.12",
+            "Microsoft.Extensions.Options@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 353,
+              "EndLine": 364
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.Debug@10.0.12",
+          "Name": "Microsoft.Extensions.Logging.Debug",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.Debug@10.0.12",
+            "UID": "ae5ffd8fc028c561"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 365,
+              "EndLine": 374
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.EventLog@10.0.12",
+          "Name": "Microsoft.Extensions.Logging.EventLog",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.EventLog@10.0.12",
+            "UID": "4af29573a18f5475"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Logging@10.0.12",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12",
+            "Microsoft.Extensions.Options@10.0.12",
+            "System.Diagnostics.EventLog@10.0.12",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 375,
+              "EndLine": 386
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.EventSource@10.0.12",
+          "Name": "Microsoft.Extensions.Logging.EventSource",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.EventSource@10.0.12",
+            "UID": "8edad5e1cd585130"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12",
+            "Microsoft.Extensions.Options@10.0.12",
+            "Microsoft.Extensions.Primitives@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 387,
+              "EndLine": 398
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Options@10.0.12",
+          "Name": "Microsoft.Extensions.Options",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Options@10.0.12",
+            "UID": "7eb4edf314f881"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Primitives@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 399,
+              "EndLine": 407
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Options.ConfigurationExtensions@10.0.12",
+          "Name": "Microsoft.Extensions.Options.ConfigurationExtensions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Options.ConfigurationExtensions@10.0.12",
+            "UID": "ac8b33480a3c4816"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Options@10.0.12",
+            "Microsoft.Extensions.Primitives@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.Configuration.Binder@10.0.12",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 408,
+              "EndLine": 419
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Primitives@10.0.12",
+          "Name": "Microsoft.Extensions.Primitives",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Primitives@10.0.12",
+            "UID": "d6808c9e26202fbc"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 420,
+              "EndLine": 424
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.TestPlatform.ObjectModel@18.10.1",
+          "Name": "Microsoft.TestPlatform.ObjectModel",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.TestPlatform.ObjectModel@18.10.1",
+            "UID": "f5d6aa864d7b9262"
+          },
+          "Version": "18.10.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 425,
+              "EndLine": 429
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.TestPlatform.TestHost@18.10.1",
+          "Name": "Microsoft.TestPlatform.TestHost",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.TestPlatform.TestHost@18.10.1",
+            "UID": "48eb119e9f8ecf31"
+          },
+          "Version": "18.10.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.TestPlatform.ObjectModel@18.10.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 430,
+              "EndLine": 437
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "SQLitePCLRaw.bundle_e_sqlite3@2.1.12",
+          "Name": "SQLitePCLRaw.bundle_e_sqlite3",
+          "Identifier": {
+            "PURL": "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.12",
+            "UID": "4c0d57c3828787b5"
+          },
+          "Version": "2.1.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "SQLitePCLRaw.lib.e_sqlite3@2.1.12",
+            "SQLitePCLRaw.provider.e_sqlite3@2.1.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 438,
+              "EndLine": 446
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "SQLitePCLRaw.core@2.1.12",
+          "Name": "SQLitePCLRaw.core",
+          "Identifier": {
+            "PURL": "pkg:nuget/SQLitePCLRaw.core@2.1.12",
+            "UID": "b3e8d9155e0ef5a3"
+          },
+          "Version": "2.1.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 447,
+              "EndLine": 451
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "SQLitePCLRaw.lib.e_sqlite3@2.1.12",
+          "Name": "SQLitePCLRaw.lib.e_sqlite3",
+          "Identifier": {
+            "PURL": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.12",
+            "UID": "12d396a80fc75790"
+          },
+          "Version": "2.1.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 452,
+              "EndLine": 456
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "SQLitePCLRaw.provider.e_sqlite3@2.1.12",
+          "Name": "SQLitePCLRaw.provider.e_sqlite3",
+          "Identifier": {
+            "PURL": "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.12",
+            "UID": "b1b78d2d1b91ff56"
+          },
+          "Version": "2.1.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "SQLitePCLRaw.core@2.1.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 457,
+              "EndLine": 464
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.Diagnostics.EventLog@10.0.12",
+          "Name": "System.Diagnostics.EventLog",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.Diagnostics.EventLog@10.0.12",
+            "UID": "4954a43df1fb0338"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 465,
+              "EndLine": 469
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.abstractions@2.0.3",
+          "Name": "xunit.abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.abstractions@2.0.3",
+            "UID": "88d16ad16bbea7a8"
+          },
+          "Version": "2.0.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 470,
+              "EndLine": 474
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.analyzers@1.18.0",
+          "Name": "xunit.analyzers",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.analyzers@1.18.0",
+            "UID": "712175f2199c0ea1"
+          },
+          "Version": "1.18.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 475,
+              "EndLine": 479
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.assert@2.9.3",
+          "Name": "xunit.assert",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.assert@2.9.3",
+            "UID": "aa66483e590c59ee"
+          },
+          "Version": "2.9.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 480,
+              "EndLine": 484
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.core@2.9.3",
+          "Name": "xunit.core",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.core@2.9.3",
+            "UID": "73445a17c9aaa8bd"
+          },
+          "Version": "2.9.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "xunit.extensibility.execution@2.9.3",
+            "xunit.extensibility.core@2.9.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 485,
+              "EndLine": 493
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.extensibility.core@2.9.3",
+          "Name": "xunit.extensibility.core",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.extensibility.core@2.9.3",
+            "UID": "3ef56ba95b5a51af"
+          },
+          "Version": "2.9.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "xunit.abstractions@2.0.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 494,
+              "EndLine": 501
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.extensibility.execution@2.9.3",
+          "Name": "xunit.extensibility.execution",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.extensibility.execution@2.9.3",
+            "UID": "627b8aa92a18960d"
+          },
+          "Version": "2.9.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "xunit.extensibility.core@2.9.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 502,
+              "EndLine": 509
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        }
+      ]
+    },
+    {
+      "Target": "web/package-lock.json",
+      "Class": "lang-pkgs",
+      "Type": "npm",
+      "Packages": [
+        {
+          "ID": "@testing-library/react@16.3.3",
+          "Name": "@testing-library/react",
+          "Identifier": {
+            "PURL": "pkg:npm/%40testing-library/react@16.3.3",
+            "UID": "3b177d6282aaf5ec"
+          },
+          "Version": "16.3.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "@babel/runtime@7.29.7",
+            "@testing-library/dom@10.4.2",
+            "react-dom@19.3.0",
+            "react@19.3.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 602,
+              "EndLine": 629
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@testing-library/user-event@14.6.7",
+          "Name": "@testing-library/user-event",
+          "Identifier": {
+            "PURL": "pkg:npm/%40testing-library/user-event@14.6.7",
+            "UID": "a63ba7e6b62ca4e4"
+          },
+          "Version": "14.6.7",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "@testing-library/dom@10.4.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 630,
+              "EndLine": 643
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "jsdom@30.1.2",
+          "Name": "jsdom",
+          "Identifier": {
+            "PURL": "pkg:npm/jsdom@30.1.2",
+            "UID": "387f1adfb4e5420b"
+          },
+          "Version": "30.1.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "@asamuzakjp/css-color@7.1.3",
+            "@asamuzakjp/dom-selector@9.2.4",
+            "@bramus/specificity@2.4.2",
+            "@csstools/css-syntax-patches-for-csstree@1.1.15",
+            "@exodus/bytes@1.16.0",
+            "css-tree@3.2.1",
+            "data-urls@8.0.0",
+            "decimal.js@10.6.0",
+            "html-encoding-sniffer@7.0.0",
+            "is-potential-custom-element-name@1.0.1",
+            "lru-cache@11.5.3",
+            "parse5@8.0.1",
+            "saxes@6.0.0",
+            "tough-cookie@6.0.2",
+            "undici@8.11.2",
+            "w3c-xmlserializer@6.0.0",
+            "webidl-conversions@8.0.1",
+            "whatwg-mimetype@5.0.0",
+            "whatwg-url@17.2.0",
+            "xml-name-validator@5.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 946,
+              "EndLine": 985
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "react@19.3.0",
+          "Name": "react",
+          "Identifier": {
+            "PURL": "pkg:npm/react@19.3.0",
+            "UID": "d6fd247a66287172"
+          },
+          "Version": "19.3.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "Locations": [
+            {
+              "StartLine": 1418,
+              "EndLine": 1426
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "react-dom@19.3.0",
+          "Name": "react-dom",
+          "Identifier": {
+            "PURL": "pkg:npm/react-dom@19.3.0",
+            "UID": "87abdcfd91443cf2"
+          },
+          "Version": "19.3.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "react@19.3.0",
+            "scheduler@0.28.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1427,
+              "EndLine": 1438
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "vite@8.3.2",
+          "Name": "vite",
+          "Identifier": {
+            "PURL": "pkg:npm/vite@8.3.2",
+            "UID": "85f0761bc15539be"
+          },
+          "Version": "8.3.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "fsevents@2.3.3",
+            "lightningcss@1.33.0",
+            "picomatch@4.0.7",
+            "postcss@8.5.29",
+            "rolldown@1.2.12",
+            "tinyglobby@0.2.17"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1620,
+              "EndLine": 1697
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "vitest@5.0.3",
+          "Name": "vitest",
+          "Identifier": {
+            "PURL": "pkg:npm/vitest@5.0.3",
+            "UID": "409390e227014001"
+          },
+          "Version": "5.0.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "@types/chai@5.2.3",
+            "@vitest/mocker@5.0.3",
+            "chai@6.3.0",
+            "es-module-lexer@2.3.2",
+            "expect-type@1.4.0",
+            "jsdom@30.1.2",
+            "magic-string@1.4.3",
+            "obug@2.2.1",
+            "picomatch@4.0.7",
+            "std-env@4.3.0",
+            "tinybench@6.2.0",
+            "tinyexec@1.3.1",
+            "tinyglobby@0.2.17",
+            "vite@8.3.2",
+            "why-is-node-running@3.2.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1698,
+              "EndLine": 1780
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@asamuzakjp/css-color@7.1.3",
+          "Name": "@asamuzakjp/css-color",
+          "Identifier": {
+            "PURL": "pkg:npm/%40asamuzakjp/css-color@7.1.3",
+            "UID": "c1e3405505b3a619"
+          },
+          "Version": "7.1.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@csstools/css-calc@3.4.3",
+            "@csstools/css-color-parser@4.2.6",
+            "@csstools/css-parser-algorithms@4.0.2",
+            "@csstools/css-tokenizer@4.0.2",
+            "lru-cache@11.5.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 22,
+              "EndLine": 38
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@asamuzakjp/dom-selector@9.2.4",
+          "Name": "@asamuzakjp/dom-selector",
+          "Identifier": {
+            "PURL": "pkg:npm/%40asamuzakjp/dom-selector@9.2.4",
+            "UID": "2820bcab373db3ff"
+          },
+          "Version": "9.2.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "bidi-js@1.1.0",
+            "css-tree@3.2.1",
+            "is-potential-custom-element-name@1.0.1",
+            "lru-cache@11.5.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 39,
+              "EndLine": 54
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@babel/code-frame@7.29.7",
+          "Name": "@babel/code-frame",
+          "Identifier": {
+            "PURL": "pkg:npm/%40babel/code-frame@7.29.7",
+            "UID": "336346b9387c2f8d"
+          },
+          "Version": "7.29.7",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@babel/helper-validator-identifier@7.29.7",
+            "js-tokens@4.0.0",
+            "picocolors@1.1.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 55,
+              "EndLine": 70
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@babel/helper-validator-identifier@7.29.7",
+          "Name": "@babel/helper-validator-identifier",
+          "Identifier": {
+            "PURL": "pkg:npm/%40babel/helper-validator-identifier@7.29.7",
+            "UID": "b5c08e5414a43517"
+          },
+          "Version": "7.29.7",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 71,
+              "EndLine": 81
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@babel/runtime@7.29.7",
+          "Name": "@babel/runtime",
+          "Identifier": {
+            "PURL": "pkg:npm/%40babel/runtime@7.29.7",
+            "UID": "6ca46797155cb913"
+          },
+          "Version": "7.29.7",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 82,
+              "EndLine": 91
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@bramus/specificity@2.4.2",
+          "Name": "@bramus/specificity",
+          "Identifier": {
+            "PURL": "pkg:npm/%40bramus/specificity@2.4.2",
+            "UID": "b9c67e98ad6bc686"
+          },
+          "Version": "2.4.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "css-tree@3.2.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 92,
+              "EndLine": 104
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@csstools/color-helpers@6.1.2",
+          "Name": "@csstools/color-helpers",
+          "Identifier": {
+            "PURL": "pkg:npm/%40csstools/color-helpers@6.1.2",
+            "UID": "ab981041f265999"
+          },
+          "Version": "6.1.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT-0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 105,
+              "EndLine": 124
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@csstools/css-calc@3.4.3",
+          "Name": "@csstools/css-calc",
+          "Identifier": {
+            "PURL": "pkg:npm/%40csstools/css-calc@3.4.3",
+            "UID": "35a3958857c36043"
+          },
+          "Version": "3.4.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@csstools/css-parser-algorithms@4.0.2",
+            "@csstools/css-tokenizer@4.0.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 125,
+              "EndLine": 148
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@csstools/css-color-parser@4.2.6",
+          "Name": "@csstools/css-color-parser",
+          "Identifier": {
+            "PURL": "pkg:npm/%40csstools/css-color-parser@4.2.6",
+            "UID": "4c8f077a4c3e255b"
+          },
+          "Version": "4.2.6",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@csstools/color-helpers@6.1.2",
+            "@csstools/css-calc@3.4.3",
+            "@csstools/css-parser-algorithms@4.0.2",
+            "@csstools/css-tokenizer@4.0.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 149,
+              "EndLine": 176
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@csstools/css-parser-algorithms@4.0.2",
+          "Name": "@csstools/css-parser-algorithms",
+          "Identifier": {
+            "PURL": "pkg:npm/%40csstools/css-parser-algorithms@4.0.2",
+            "UID": "d010c90e25a86295"
+          },
+          "Version": "4.0.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@csstools/css-tokenizer@4.0.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 177,
+              "EndLine": 199
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@csstools/css-syntax-patches-for-csstree@1.1.15",
+          "Name": "@csstools/css-syntax-patches-for-csstree",
+          "Identifier": {
+            "PURL": "pkg:npm/%40csstools/css-syntax-patches-for-csstree@1.1.15",
+            "UID": "e6a532feed6fdb82"
+          },
+          "Version": "1.1.15",
+          "Dev": true,
+          "Licenses": [
+            "MIT-0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "css-tree@3.2.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 200,
+              "EndLine": 224
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@csstools/css-tokenizer@4.0.2",
+          "Name": "@csstools/css-tokenizer",
+          "Identifier": {
+            "PURL": "pkg:npm/%40csstools/css-tokenizer@4.0.2",
+            "UID": "ec3285ef0d01479"
+          },
+          "Version": "4.0.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 225,
+              "EndLine": 244
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@exodus/bytes@1.16.0",
+          "Name": "@exodus/bytes",
+          "Identifier": {
+            "PURL": "pkg:npm/%40exodus/bytes@1.16.0",
+            "UID": "ac055c86da610377"
+          },
+          "Version": "1.16.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 245,
+              "EndLine": 262
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@jridgewell/resolve-uri@3.1.2",
+          "Name": "@jridgewell/resolve-uri",
+          "Identifier": {
+            "PURL": "pkg:npm/%40jridgewell/resolve-uri@3.1.2",
+            "UID": "1ab3bfcbf8aec084"
+          },
+          "Version": "3.1.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 263,
+              "EndLine": 272
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@jridgewell/sourcemap-codec@1.6.0",
+          "Name": "@jridgewell/sourcemap-codec",
+          "Identifier": {
+            "PURL": "pkg:npm/%40jridgewell/sourcemap-codec@1.6.0",
+            "UID": "eb0bcccc9cd0310a"
+          },
+          "Version": "1.6.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 273,
+              "EndLine": 279
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@jridgewell/trace-mapping@0.3.31",
+          "Name": "@jridgewell/trace-mapping",
+          "Identifier": {
+            "PURL": "pkg:npm/%40jridgewell/trace-mapping@0.3.31",
+            "UID": "59382d03f6baf343"
+          },
+          "Version": "0.3.31",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@jridgewell/resolve-uri@3.1.2",
+            "@jridgewell/sourcemap-codec@1.6.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 280,
+              "EndLine": 290
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@oxc-project/types@0.152.0",
+          "Name": "@oxc-project/types",
+          "Identifier": {
+            "PURL": "pkg:npm/%40oxc-project/types@0.152.0",
+            "UID": "ee3f0bd88682d580"
+          },
+          "Version": "0.152.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 291,
+              "EndLine": 300
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-android-arm-eabi@1.2.12",
+          "Name": "@rolldown/binding-android-arm-eabi",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-android-arm-eabi@1.2.12",
+            "UID": "a2b9753015888d16"
+          },
+          "Version": "1.2.12",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 301,
+              "EndLine": 317
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-android-arm64@1.2.12",
+          "Name": "@rolldown/binding-android-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-android-arm64@1.2.12",
+            "UID": "464f7a7ab48b0a72"
+          },
+          "Version": "1.2.12",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 318,
+              "EndLine": 334
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-darwin-arm64@1.2.12",
+          "Name": "@rolldown/binding-darwin-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-darwin-arm64@1.2.12",
+            "UID": "b51ffe770edbb03a"
+          },
+          "Version": "1.2.12",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 335,
+              "EndLine": 351
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-darwin-x64@1.2.12",
+          "Name": "@rolldown/binding-darwin-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-darwin-x64@1.2.12",
+            "UID": "9bf4d98f0d2503ba"
+          },
+          "Version": "1.2.12",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 352,
+              "EndLine": 368
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-freebsd-x64@1.2.12",
+          "Name": "@rolldown/binding-freebsd-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-freebsd-x64@1.2.12",
+            "UID": "7750d53a6835df2a"
+          },
+          "Version": "1.2.12",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 369,
+              "EndLine": 385
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-linux-arm-gnueabihf@1.2.12",
+          "Name": "@rolldown/binding-linux-arm-gnueabihf",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-linux-arm-gnueabihf@1.2.12",
+            "UID": "97fccb10b4317f68"
+          },
+          "Version": "1.2.12",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 386,
+              "EndLine": 402
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-linux-arm64-gnu@1.2.12",
+          "Name": "@rolldown/binding-linux-arm64-gnu",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-linux-arm64-gnu@1.2.12",
+            "UID": "a414bdac83351a58"
+          },
+          "Version": "1.2.12",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 403,
+              "EndLine": 422
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-linux-arm64-musl@1.2.12",
+          "Name": "@rolldown/binding-linux-arm64-musl",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-linux-arm64-musl@1.2.12",
+            "UID": "eed7a6708355c120"
+          },
+          "Version": "1.2.12",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 423,
+              "EndLine": 442
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-linux-ppc64-gnu@1.2.12",
+          "Name": "@rolldown/binding-linux-ppc64-gnu",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-linux-ppc64-gnu@1.2.12",
+            "UID": "8e30e9680398711c"
+          },
+          "Version": "1.2.12",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 443,
+              "EndLine": 462
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-linux-s390x-gnu@1.2.12",
+          "Name": "@rolldown/binding-linux-s390x-gnu",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-linux-s390x-gnu@1.2.12",
+            "UID": "1082523b4a1e2c60"
+          },
+          "Version": "1.2.12",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 463,
+              "EndLine": 482
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-linux-x64-gnu@1.2.12",
+          "Name": "@rolldown/binding-linux-x64-gnu",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-linux-x64-gnu@1.2.12",
+            "UID": "c8873e238606c551"
+          },
+          "Version": "1.2.12",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 483,
+              "EndLine": 502
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-linux-x64-musl@1.2.12",
+          "Name": "@rolldown/binding-linux-x64-musl",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-linux-x64-musl@1.2.12",
+            "UID": "100df90e442a1485"
+          },
+          "Version": "1.2.12",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 503,
+              "EndLine": 522
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-openharmony-arm64@1.2.12",
+          "Name": "@rolldown/binding-openharmony-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-openharmony-arm64@1.2.12",
+            "UID": "6adf9039242c0990"
+          },
+          "Version": "1.2.12",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 523,
+              "EndLine": 539
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-win32-arm64-msvc@1.2.12",
+          "Name": "@rolldown/binding-win32-arm64-msvc",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-win32-arm64-msvc@1.2.12",
+            "UID": "cceaa139371adb6"
+          },
+          "Version": "1.2.12",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 540,
+              "EndLine": 556
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-win32-x64-msvc@1.2.12",
+          "Name": "@rolldown/binding-win32-x64-msvc",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-win32-x64-msvc@1.2.12",
+            "UID": "fd18134e780cd13f"
+          },
+          "Version": "1.2.12",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 557,
+              "EndLine": 573
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/pluginutils@1.0.1",
+          "Name": "@rolldown/pluginutils",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/pluginutils@1.0.1",
+            "UID": "e231a950088880f9"
+          },
+          "Version": "1.0.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 574,
+              "EndLine": 580
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@testing-library/dom@10.4.2",
+          "Name": "@testing-library/dom",
+          "Identifier": {
+            "PURL": "pkg:npm/%40testing-library/dom@10.4.2",
+            "UID": "bb5cfddb3eba0329"
+          },
+          "Version": "10.4.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@babel/code-frame@7.29.7",
+            "@babel/runtime@7.29.7",
+            "@types/aria-query@5.0.4",
+            "aria-query@5.3.0",
+            "dom-accessibility-api@0.5.16",
+            "lz-string@1.5.0",
+            "picocolors@1.1.1",
+            "pretty-format@27.5.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 581,
+              "EndLine": 601
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@types/aria-query@5.0.4",
+          "Name": "@types/aria-query",
+          "Identifier": {
+            "PURL": "pkg:npm/%40types/aria-query@5.0.4",
+            "UID": "fdc9dd0948212caf"
+          },
+          "Version": "5.0.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 644,
+              "EndLine": 651
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@types/chai@5.2.3",
+          "Name": "@types/chai",
+          "Identifier": {
+            "PURL": "pkg:npm/%40types/chai@5.2.3",
+            "UID": "ede5d48bd0d3c7f5"
+          },
+          "Version": "5.2.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/deep-eql@4.0.2",
+            "assertion-error@2.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 652,
+              "EndLine": 662
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@types/deep-eql@4.0.2",
+          "Name": "@types/deep-eql",
+          "Identifier": {
+            "PURL": "pkg:npm/%40types/deep-eql@4.0.2",
+            "UID": "70ad4ccdacc38ec3"
+          },
+          "Version": "4.0.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 663,
+              "EndLine": 669
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@types/estree@1.0.9",
+          "Name": "@types/estree",
+          "Identifier": {
+            "PURL": "pkg:npm/%40types/estree@1.0.9",
+            "UID": "7084a112d322359e"
+          },
+          "Version": "1.0.9",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 670,
+              "EndLine": 676
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@vitest/mocker@5.0.3",
+          "Name": "@vitest/mocker",
+          "Identifier": {
+            "PURL": "pkg:npm/%40vitest/mocker@5.0.3",
+            "UID": "ee3a4a9a94346a27"
+          },
+          "Version": "5.0.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@jridgewell/trace-mapping@0.3.31",
+            "@vitest/spy@5.0.3",
+            "estree-walker@3.0.3",
+            "magic-string@1.4.3",
+            "vite@8.3.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 677,
+              "EndLine": 704
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@vitest/spy@5.0.3",
+          "Name": "@vitest/spy",
+          "Identifier": {
+            "PURL": "pkg:npm/%40vitest/spy@5.0.3",
+            "UID": "15c8a04fe8b85ad3"
+          },
+          "Version": "5.0.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 705,
+              "EndLine": 714
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "ansi-regex@5.0.1",
+          "Name": "ansi-regex",
+          "Identifier": {
+            "PURL": "pkg:npm/ansi-regex@5.0.1",
+            "UID": "ce08a75a0741c28c"
+          },
+          "Version": "5.0.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 715,
+              "EndLine": 725
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "ansi-styles@5.2.0",
+          "Name": "ansi-styles",
+          "Identifier": {
+            "PURL": "pkg:npm/ansi-styles@5.2.0",
+            "UID": "152e6e5d23f5f154"
+          },
+          "Version": "5.2.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 726,
+              "EndLine": 739
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "aria-query@5.3.0",
+          "Name": "aria-query",
+          "Identifier": {
+            "PURL": "pkg:npm/aria-query@5.3.0",
+            "UID": "6d2d81ac8313adc2"
+          },
+          "Version": "5.3.0",
+          "Dev": true,
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "dequal@2.0.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 740,
+              "EndLine": 750
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "assertion-error@2.0.1",
+          "Name": "assertion-error",
+          "Identifier": {
+            "PURL": "pkg:npm/assertion-error@2.0.1",
+            "UID": "d8e75bdf25d6558e"
+          },
+          "Version": "2.0.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 751,
+              "EndLine": 760
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "bidi-js@1.1.0",
+          "Name": "bidi-js",
+          "Identifier": {
+            "PURL": "pkg:npm/bidi-js@1.1.0",
+            "UID": "b805eedb3da2da3b"
+          },
+          "Version": "1.1.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "require-from-string@2.0.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 761,
+              "EndLine": 770
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "chai@6.3.0",
+          "Name": "chai",
+          "Identifier": {
+            "PURL": "pkg:npm/chai@6.3.0",
+            "UID": "ce8c1382e2132b00"
+          },
+          "Version": "6.3.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 771,
+              "EndLine": 780
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "css-tree@3.2.1",
+          "Name": "css-tree",
+          "Identifier": {
+            "PURL": "pkg:npm/css-tree@3.2.1",
+            "UID": "6c8d10c1241c4392"
+          },
+          "Version": "3.2.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "mdn-data@2.27.1",
+            "source-map-js@1.2.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 781,
+              "EndLine": 794
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "data-urls@8.0.0",
+          "Name": "data-urls",
+          "Identifier": {
+            "PURL": "pkg:npm/data-urls@8.0.0",
+            "UID": "18a081832866511d"
+          },
+          "Version": "8.0.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "whatwg-mimetype@5.0.0",
+            "whatwg-url@17.2.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 795,
+              "EndLine": 808
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "decimal.js@10.6.0",
+          "Name": "decimal.js",
+          "Identifier": {
+            "PURL": "pkg:npm/decimal.js@10.6.0",
+            "UID": "624bc3e7f6d84449"
+          },
+          "Version": "10.6.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 809,
+              "EndLine": 815
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "dequal@2.0.3",
+          "Name": "dequal",
+          "Identifier": {
+            "PURL": "pkg:npm/dequal@2.0.3",
+            "UID": "dbf93572db62bc60"
+          },
+          "Version": "2.0.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 816,
+              "EndLine": 826
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "detect-libc@2.1.2",
+          "Name": "detect-libc",
+          "Identifier": {
+            "PURL": "pkg:npm/detect-libc@2.1.2",
+            "UID": "3ee444c35ee63a07"
+          },
+          "Version": "2.1.2",
+          "Dev": true,
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 827,
+              "EndLine": 836
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "dom-accessibility-api@0.5.16",
+          "Name": "dom-accessibility-api",
+          "Identifier": {
+            "PURL": "pkg:npm/dom-accessibility-api@0.5.16",
+            "UID": "e3ab9544c5462675"
+          },
+          "Version": "0.5.16",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 837,
+              "EndLine": 844
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "entities@8.1.0",
+          "Name": "entities",
+          "Identifier": {
+            "PURL": "pkg:npm/entities@8.1.0",
+            "UID": "6951599d6cb595fb"
+          },
+          "Version": "8.1.0",
+          "Dev": true,
+          "Licenses": [
+            "BSD-2-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 845,
+              "EndLine": 857
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "es-module-lexer@2.3.2",
+          "Name": "es-module-lexer",
+          "Identifier": {
+            "PURL": "pkg:npm/es-module-lexer@2.3.2",
+            "UID": "6a45aeb55e72a46e"
+          },
+          "Version": "2.3.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 858,
+              "EndLine": 864
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "estree-walker@3.0.3",
+          "Name": "estree-walker",
+          "Identifier": {
+            "PURL": "pkg:npm/estree-walker@3.0.3",
+            "UID": "dea0c4359918b6e2"
+          },
+          "Version": "3.0.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/estree@1.0.9"
+          ],
+          "Locations": [
+            {
+              "StartLine": 865,
+              "EndLine": 874
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "expect-type@1.4.0",
+          "Name": "expect-type",
+          "Identifier": {
+            "PURL": "pkg:npm/expect-type@1.4.0",
+            "UID": "9b0d63666afe562"
+          },
+          "Version": "1.4.0",
+          "Dev": true,
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 875,
+              "EndLine": 884
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "fdir@6.5.0",
+          "Name": "fdir",
+          "Identifier": {
+            "PURL": "pkg:npm/fdir@6.5.0",
+            "UID": "ab14bd3bf8d578ae"
+          },
+          "Version": "6.5.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "picomatch@4.0.7"
+          ],
+          "Locations": [
+            {
+              "StartLine": 885,
+              "EndLine": 902
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "fsevents@2.3.3",
+          "Name": "fsevents",
+          "Identifier": {
+            "PURL": "pkg:npm/fsevents@2.3.3",
+            "UID": "ec971ca2bf84ba42"
+          },
+          "Version": "2.3.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 903,
+              "EndLine": 917
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "html-encoding-sniffer@7.0.0",
+          "Name": "html-encoding-sniffer",
+          "Identifier": {
+            "PURL": "pkg:npm/html-encoding-sniffer@7.0.0",
+            "UID": "969442d3bd8fda9c"
+          },
+          "Version": "7.0.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@exodus/bytes@1.16.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 918,
+              "EndLine": 930
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "is-potential-custom-element-name@1.0.1",
+          "Name": "is-potential-custom-element-name",
+          "Identifier": {
+            "PURL": "pkg:npm/is-potential-custom-element-name@1.0.1",
+            "UID": "4dce33be0cb69625"
+          },
+          "Version": "1.0.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 931,
+              "EndLine": 937
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "js-tokens@4.0.0",
+          "Name": "js-tokens",
+          "Identifier": {
+            "PURL": "pkg:npm/js-tokens@4.0.0",
+            "UID": "79498eb21dc825a1"
+          },
+          "Version": "4.0.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 938,
+              "EndLine": 945
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss@1.33.0",
+          "Name": "lightningcss",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss@1.33.0",
+            "UID": "71040343907d495d"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "detect-libc@2.1.2",
+            "lightningcss-android-arm64@1.33.0",
+            "lightningcss-darwin-arm64@1.33.0",
+            "lightningcss-darwin-x64@1.33.0",
+            "lightningcss-freebsd-x64@1.33.0",
+            "lightningcss-linux-arm-gnueabihf@1.33.0",
+            "lightningcss-linux-arm64-gnu@1.33.0",
+            "lightningcss-linux-arm64-musl@1.33.0",
+            "lightningcss-linux-x64-gnu@1.33.0",
+            "lightningcss-linux-x64-musl@1.33.0",
+            "lightningcss-win32-arm64-msvc@1.33.0",
+            "lightningcss-win32-x64-msvc@1.33.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 986,
+              "EndLine": 1015
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-android-arm64@1.33.0",
+          "Name": "lightningcss-android-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-android-arm64@1.33.0",
+            "UID": "bb377ea425beb204"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1016,
+              "EndLine": 1036
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-darwin-arm64@1.33.0",
+          "Name": "lightningcss-darwin-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-darwin-arm64@1.33.0",
+            "UID": "27730c3362ba7d04"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1037,
+              "EndLine": 1057
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-darwin-x64@1.33.0",
+          "Name": "lightningcss-darwin-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-darwin-x64@1.33.0",
+            "UID": "c6b96b8eaa48dcf6"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1058,
+              "EndLine": 1078
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-freebsd-x64@1.33.0",
+          "Name": "lightningcss-freebsd-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-freebsd-x64@1.33.0",
+            "UID": "a7857ee4b6bd4525"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1079,
+              "EndLine": 1099
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-linux-arm-gnueabihf@1.33.0",
+          "Name": "lightningcss-linux-arm-gnueabihf",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-linux-arm-gnueabihf@1.33.0",
+            "UID": "95ca85f98bcd2ee"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1100,
+              "EndLine": 1120
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-linux-arm64-gnu@1.33.0",
+          "Name": "lightningcss-linux-arm64-gnu",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-linux-arm64-gnu@1.33.0",
+            "UID": "a371c70a8513b42c"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1121,
+              "EndLine": 1144
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-linux-arm64-musl@1.33.0",
+          "Name": "lightningcss-linux-arm64-musl",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-linux-arm64-musl@1.33.0",
+            "UID": "440a644866375754"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1145,
+              "EndLine": 1168
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-linux-x64-gnu@1.33.0",
+          "Name": "lightningcss-linux-x64-gnu",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-linux-x64-gnu@1.33.0",
+            "UID": "2e86b0667303fc7a"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1169,
+              "EndLine": 1192
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-linux-x64-musl@1.33.0",
+          "Name": "lightningcss-linux-x64-musl",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-linux-x64-musl@1.33.0",
+            "UID": "46b99a132fb9d841"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1193,
+              "EndLine": 1216
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-win32-arm64-msvc@1.33.0",
+          "Name": "lightningcss-win32-arm64-msvc",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-win32-arm64-msvc@1.33.0",
+            "UID": "ad5b5962aa8fb7c6"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1217,
+              "EndLine": 1237
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-win32-x64-msvc@1.33.0",
+          "Name": "lightningcss-win32-x64-msvc",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-win32-x64-msvc@1.33.0",
+            "UID": "e3802bb6ba7cc8a8"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1238,
+              "EndLine": 1258
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lru-cache@11.5.3",
+          "Name": "lru-cache",
+          "Identifier": {
+            "PURL": "pkg:npm/lru-cache@11.5.3",
+            "UID": "d4938d0127c81917"
+          },
+          "Version": "11.5.3",
+          "Dev": true,
+          "Licenses": [
+            "BlueOak-1.0.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1259,
+              "EndLine": 1268
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lz-string@1.5.0",
+          "Name": "lz-string",
+          "Identifier": {
+            "PURL": "pkg:npm/lz-string@1.5.0",
+            "UID": "7bf39e4e1af829a2"
+          },
+          "Version": "1.5.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1269,
+              "EndLine": 1279
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "magic-string@1.4.3",
+          "Name": "magic-string",
+          "Identifier": {
+            "PURL": "pkg:npm/magic-string@1.4.3",
+            "UID": "604885fcb43fe499"
+          },
+          "Version": "1.4.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@jridgewell/sourcemap-codec@1.6.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1280,
+              "EndLine": 1289
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "mdn-data@2.27.1",
+          "Name": "mdn-data",
+          "Identifier": {
+            "PURL": "pkg:npm/mdn-data@2.27.1",
+            "UID": "cffe3b7620d5fc67"
+          },
+          "Version": "2.27.1",
+          "Dev": true,
+          "Licenses": [
+            "CC0-1.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1290,
+              "EndLine": 1296
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "nanoid@3.3.20",
+          "Name": "nanoid",
+          "Identifier": {
+            "PURL": "pkg:npm/nanoid@3.3.20",
+            "UID": "86ad6701e963674b"
+          },
+          "Version": "3.3.20",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1297,
+              "EndLine": 1315
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "obug@2.2.1",
+          "Name": "obug",
+          "Identifier": {
+            "PURL": "pkg:npm/obug@2.2.1",
+            "UID": "f92df31da8a7d4f6"
+          },
+          "Version": "2.2.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1316,
+              "EndLine": 1329
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "parse5@8.0.1",
+          "Name": "parse5",
+          "Identifier": {
+            "PURL": "pkg:npm/parse5@8.0.1",
+            "UID": "b3b78e0851ed23ed"
+          },
+          "Version": "8.0.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "entities@8.1.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1330,
+              "EndLine": 1342
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "picocolors@1.1.1",
+          "Name": "picocolors",
+          "Identifier": {
+            "PURL": "pkg:npm/picocolors@1.1.1",
+            "UID": "e3084ff21b6f6b75"
+          },
+          "Version": "1.1.1",
+          "Dev": true,
+          "Licenses": [
+            "ISC"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1343,
+              "EndLine": 1349
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "picomatch@4.0.7",
+          "Name": "picomatch",
+          "Identifier": {
+            "PURL": "pkg:npm/picomatch@4.0.7",
+            "UID": "38609d8dd099174d"
+          },
+          "Version": "4.0.7",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1350,
+              "EndLine": 1362
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "postcss@8.5.29",
+          "Name": "postcss",
+          "Identifier": {
+            "PURL": "pkg:npm/postcss@8.5.29",
+            "UID": "67bc869c4246e520"
+          },
+          "Version": "8.5.29",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "nanoid@3.3.20",
+            "picocolors@1.1.1",
+            "source-map-js@1.2.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1363,
+              "EndLine": 1391
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "pretty-format@27.5.1",
+          "Name": "pretty-format",
+          "Identifier": {
+            "PURL": "pkg:npm/pretty-format@27.5.1",
+            "UID": "16da0d64079bd4c1"
+          },
+          "Version": "27.5.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "ansi-regex@5.0.1",
+            "ansi-styles@5.2.0",
+            "react-is@17.0.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1392,
+              "EndLine": 1407
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "punycode@2.3.1",
+          "Name": "punycode",
+          "Identifier": {
+            "PURL": "pkg:npm/punycode@2.3.1",
+            "UID": "7e5cbbeac608eed7"
+          },
+          "Version": "2.3.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1408,
+              "EndLine": 1417
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "react-is@17.0.2",
+          "Name": "react-is",
+          "Identifier": {
+            "PURL": "pkg:npm/react-is@17.0.2",
+            "UID": "72ed1f6b668cdef3"
+          },
+          "Version": "17.0.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1439,
+              "EndLine": 1446
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "require-from-string@2.0.2",
+          "Name": "require-from-string",
+          "Identifier": {
+            "PURL": "pkg:npm/require-from-string@2.0.2",
+            "UID": "ad7f6d672e56598b"
+          },
+          "Version": "2.0.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1447,
+              "EndLine": 1456
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "rolldown@1.2.12",
+          "Name": "rolldown",
+          "Identifier": {
+            "PURL": "pkg:npm/rolldown@1.2.12",
+            "UID": "c3107f38600c619f"
+          },
+          "Version": "1.2.12",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@oxc-project/types@0.152.0",
+            "@rolldown/binding-android-arm-eabi@1.2.12",
+            "@rolldown/binding-android-arm64@1.2.12",
+            "@rolldown/binding-darwin-arm64@1.2.12",
+            "@rolldown/binding-darwin-x64@1.2.12",
+            "@rolldown/binding-freebsd-x64@1.2.12",
+            "@rolldown/binding-linux-arm-gnueabihf@1.2.12",
+            "@rolldown/binding-linux-arm64-gnu@1.2.12",
+            "@rolldown/binding-linux-arm64-musl@1.2.12",
+            "@rolldown/binding-linux-ppc64-gnu@1.2.12",
+            "@rolldown/binding-linux-s390x-gnu@1.2.12",
+            "@rolldown/binding-linux-x64-gnu@1.2.12",
+            "@rolldown/binding-linux-x64-musl@1.2.12",
+            "@rolldown/binding-openharmony-arm64@1.2.12",
+            "@rolldown/binding-win32-arm64-msvc@1.2.12",
+            "@rolldown/binding-win32-x64-msvc@1.2.12",
+            "@rolldown/pluginutils@1.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1457,
+              "EndLine": 1490
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "saxes@6.0.0",
+          "Name": "saxes",
+          "Identifier": {
+            "PURL": "pkg:npm/saxes@6.0.0",
+            "UID": "e69d04fa34d93a63"
+          },
+          "Version": "6.0.0",
+          "Dev": true,
+          "Licenses": [
+            "ISC"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "xmlchars@2.2.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1491,
+              "EndLine": 1503
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "scheduler@0.28.0",
+          "Name": "scheduler",
+          "Identifier": {
+            "PURL": "pkg:npm/scheduler@0.28.0",
+            "UID": "d37d9cdb38f71de6"
+          },
+          "Version": "0.28.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1504,
+              "EndLine": 1509
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "source-map-js@1.2.2",
+          "Name": "source-map-js",
+          "Identifier": {
+            "PURL": "pkg:npm/source-map-js@1.2.2",
+            "UID": "4a54ef6e6b0b06ee"
+          },
+          "Version": "1.2.2",
+          "Dev": true,
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1510,
+              "EndLine": 1519
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "std-env@4.3.0",
+          "Name": "std-env",
+          "Identifier": {
+            "PURL": "pkg:npm/std-env@4.3.0",
+            "UID": "9e46d8611d24c78b"
+          },
+          "Version": "4.3.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1520,
+              "EndLine": 1526
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "tinybench@6.2.0",
+          "Name": "tinybench",
+          "Identifier": {
+            "PURL": "pkg:npm/tinybench@6.2.0",
+            "UID": "4d5bfeceb65a6db6"
+          },
+          "Version": "6.2.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1527,
+              "EndLine": 1536
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "tinyexec@1.3.1",
+          "Name": "tinyexec",
+          "Identifier": {
+            "PURL": "pkg:npm/tinyexec@1.3.1",
+            "UID": "3c7b975c183c84ae"
+          },
+          "Version": "1.3.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1537,
+              "EndLine": 1546
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "tinyglobby@0.2.17",
+          "Name": "tinyglobby",
+          "Identifier": {
+            "PURL": "pkg:npm/tinyglobby@0.2.17",
+            "UID": "b9e309b053bff985"
+          },
+          "Version": "0.2.17",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "fdir@6.5.0",
+            "picomatch@4.0.7"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1547,
+              "EndLine": 1563
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "tldts@7.4.16",
+          "Name": "tldts",
+          "Identifier": {
+            "PURL": "pkg:npm/tldts@7.4.16",
+            "UID": "1eb5a38622d66028"
+          },
+          "Version": "7.4.16",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "tldts-core@7.4.16"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1564,
+              "EndLine": 1576
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "tldts-core@7.4.16",
+          "Name": "tldts-core",
+          "Identifier": {
+            "PURL": "pkg:npm/tldts-core@7.4.16",
+            "UID": "bb0e3680e34bae6a"
+          },
+          "Version": "7.4.16",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1577,
+              "EndLine": 1583
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "tough-cookie@6.0.2",
+          "Name": "tough-cookie",
+          "Identifier": {
+            "PURL": "pkg:npm/tough-cookie@6.0.2",
+            "UID": "5ee5d5f462ffed26"
+          },
+          "Version": "6.0.2",
+          "Dev": true,
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "tldts@7.4.16"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1584,
+              "EndLine": 1596
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "tr46@7.0.0",
+          "Name": "tr46",
+          "Identifier": {
+            "PURL": "pkg:npm/tr46@7.0.0",
+            "UID": "db2812e0d9b04f20"
+          },
+          "Version": "7.0.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "punycode@2.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1597,
+              "EndLine": 1609
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "undici@8.11.2",
+          "Name": "undici",
+          "Identifier": {
+            "PURL": "pkg:npm/undici@8.11.2",
+            "UID": "8c537dc10ea55cfe"
+          },
+          "Version": "8.11.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1610,
+              "EndLine": 1619
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "w3c-xmlserializer@6.0.0",
+          "Name": "w3c-xmlserializer",
+          "Identifier": {
+            "PURL": "pkg:npm/w3c-xmlserializer@6.0.0",
+            "UID": "ead4b7f25cfc7dd"
+          },
+          "Version": "6.0.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "xml-name-validator@5.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1781,
+              "EndLine": 1793
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "webidl-conversions@8.0.1",
+          "Name": "webidl-conversions",
+          "Identifier": {
+            "PURL": "pkg:npm/webidl-conversions@8.0.1",
+            "UID": "f385473d4ee1402e"
+          },
+          "Version": "8.0.1",
+          "Dev": true,
+          "Licenses": [
+            "BSD-2-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1794,
+              "EndLine": 1803
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "whatwg-mimetype@5.0.0",
+          "Name": "whatwg-mimetype",
+          "Identifier": {
+            "PURL": "pkg:npm/whatwg-mimetype@5.0.0",
+            "UID": "619899f4f516653d"
+          },
+          "Version": "5.0.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1804,
+              "EndLine": 1813
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "whatwg-url@17.2.0",
+          "Name": "whatwg-url",
+          "Identifier": {
+            "PURL": "pkg:npm/whatwg-url@17.2.0",
+            "UID": "34e051cd2b1c1bd7"
+          },
+          "Version": "17.2.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@exodus/bytes@1.16.0",
+            "tr46@7.0.0",
+            "webidl-conversions@8.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1814,
+              "EndLine": 1828
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "why-is-node-running@3.2.1",
+          "Name": "why-is-node-running",
+          "Identifier": {
+            "PURL": "pkg:npm/why-is-node-running@3.2.1",
+            "UID": "5352efb642825568"
+          },
+          "Version": "3.2.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1829,
+              "EndLine": 1841
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "xml-name-validator@5.0.0",
+          "Name": "xml-name-validator",
+          "Identifier": {
+            "PURL": "pkg:npm/xml-name-validator@5.0.0",
+            "UID": "c891e3a0ebde1322"
+          },
+          "Version": "5.0.0",
+          "Dev": true,
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1842,
+              "EndLine": 1851
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "xmlchars@2.2.0",
+          "Name": "xmlchars",
+          "Identifier": {
+            "PURL": "pkg:npm/xmlchars@2.2.0",
+            "UID": "269751a4d72f0637"
+          },
+          "Version": "2.2.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1852,
+              "EndLine": 1858
+            }
+          ],
+          "AnalyzedBy": "npm"
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-109383",
+          "VendorIDs": [
+            "GHSA-2m5v-pch6-74hx"
+          ],
+          "PkgID": "undici@8.11.2",
+          "PkgName": "undici",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/undici@8.11.2",
+            "UID": "8c537dc10ea55cfe"
+          },
+          "InstalledVersion": "8.11.2",
+          "FixedVersion": "6.29.1, 7.30.1, 8.12.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-109383",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:075e6c8d4a1b0670325bf9bf8f18be2b603feb3fd36d543efe97d0cbc96d7db5",
+          "Title": "undici: undici: Certificate validation bypass via dropped TLS options in Agent",
+          "Description": "undici is an HTTP client library for Node.js. In versions 4.0.0 through 6.29.0, 7.0.0 through 7.30.0, and 8.0.0 through 8.12.1, its Agent dispatcher passes its constructor options through a JSON-based deep clone before forwarding them to each per-origin pool, and because JSON cannot represent functions, a caller-supplied tls option containing a checkServerIdentity callback is silently dropped before it reaches the TLS layer. As a result, a TLS peer whose certificate a custom checkServerIdentity was written to reject, but which passes Node's default hostname and chain checks, is silently accepted. Because Agent is the default dispatcher behind request, fetch, and setGlobalDispatcher, this affects the path most applications use, and EnvHttpProxyAgent is affected on its direct and no-proxy routes as well, while only applications that pass a function-valued tls option such as a custom checkServerIdentity for certificate or public-key pinning are at risk. The issue is fixed in undici 6.29.1, 7.30.1, and 8.12.2, which preserve the tls option outside the JSON clone so custom verification callbacks are forwarded unchanged, and users should upgrade to one of those versions or later. As a workaround, pass the TLS options through connect instead of tls, or for proxied destinations use requestTls and proxyTls.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-295"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "ghsa": 3,
+            "nvd": 4,
+            "oracle-oval": 3,
+            "photon": 4,
+            "redhat": 3,
+            "rocky": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 7.4
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 9.1
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 7.4
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:98522",
+            "https://access.redhat.com/security/cve/CVE-2026-109383",
+            "https://bugzilla.redhat.com/2542700",
+            "https://bugzilla.redhat.com/2542707",
+            "https://bugzilla.redhat.com/2553656",
+            "https://bugzilla.redhat.com/2553677",
+            "https://bugzilla.redhat.com/2553678",
+            "https://bugzilla.redhat.com/2553679",
+            "https://bugzilla.redhat.com/2558973",
+            "https://bugzilla.redhat.com/2559870",
+            "https://bugzilla.redhat.com/2559873",
+            "https://bugzilla.redhat.com/2559875",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2542700",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2542707",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2553656",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2553677",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2553678",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2553679",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2558973",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2559870",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2559873",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2559875",
+            "https://cna.openjsf.org/security-advisories.html",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102276",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102278",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105482",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105483",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106069",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-109383",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-109829",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-109869",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111497",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-87018",
+            "https://errata.almalinux.org/9/ALSA-2026-98522.html",
+            "https://errata.rockylinux.org/RLSA-2026:98522",
+            "https://github.com/nodejs/undici",
+            "https://github.com/nodejs/undici/commit/04cb74b1db131ff8f5b4557dce811cbf5f4664b4",
+            "https://github.com/nodejs/undici/commit/8c59f6b302898cb2e9b0f7962cd7212b6e597c9f",
+            "https://github.com/nodejs/undici/commit/f75eac00ac17",
+            "https://github.com/nodejs/undici/commit/f75eac00ac177f7b2e6c8bfbd52d4113164286e6",
+            "https://github.com/nodejs/undici/releases/tag/v6.29.1",
+            "https://github.com/nodejs/undici/releases/tag/v7.30.1",
+            "https://github.com/nodejs/undici/releases/tag/v8.12.2",
+            "https://github.com/nodejs/undici/security/advisories/GHSA-2m5v-pch6-74hx",
+            "https://linux.oracle.com/cve/CVE-2026-109383.html",
+            "https://linux.oracle.com/errata/ELSA-2026-98619.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-109383",
+            "https://www.cve.org/CVERecord?id=CVE-2026-109383"
+          ],
+          "PublishedDate": "2026-10-15T19:17:20.853Z",
+          "LastModifiedDate": "2026-10-19T20:45:52.41Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-109829",
+          "VendorIDs": [
+            "GHSA-4w7w-5xrc-9h26"
+          ],
+          "PkgID": "undici@8.11.2",
+          "PkgName": "undici",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/undici@8.11.2",
+            "UID": "8c537dc10ea55cfe"
+          },
+          "InstalledVersion": "8.11.2",
+          "FixedVersion": "7.30.1, 8.12.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-109829",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:dd8706f92fad8b33730489fe6c3ec31f7fbf37e46acc89d04155789a458b8cfb",
+          "Title": "undici: undici: Cache poisoning and information disclosure via improper cross-origin redirect caching",
+          "Description": "undici is an HTTP client library for Node.js. In versions 7.0.0 through 7.30.0 and 8.0.0 through 8.12.1, when an originless Agent composes the redirect and cache interceptors in that order with a shared cache store, the cache builds its key from the original request URL before the redirect handler changes the origin, so a response produced after a cross-origin redirect is stored under the original key. An attacker who controls the target of a redirect from a trusted URL can have their response cached under that trusted URL and served to later callers, allowing persistent cache poisoning, and the same key confusion lets a private, non-stored redirect response to a user-specific resource be stored under the original URL and served to a later unauthenticated caller, disclosing private data. Applications are affected only when an originless Agent, a shared cache store, and the redirect-then-cache composition are all used. The issue is fixed in undici 7.30.1 and 8.12.2, which verify the producing origin still matches the cache key and preserve each redirect hop's cache-control policy before storing, and users should upgrade to one of those versions or later. As a workaround, compose the cache interceptor before the redirect interceptor, use per-origin dispatchers and cache stores, or disable shared caching on redirect-capable requests.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-346",
+            "CWE-524"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "ghsa": 3,
+            "nvd": 4,
+            "oracle-oval": 3,
+            "redhat": 3,
+            "rocky": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 7.4
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 9.1
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 7.4
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:98522",
+            "https://access.redhat.com/security/cve/CVE-2026-109829",
+            "https://bugzilla.redhat.com/2542700",
+            "https://bugzilla.redhat.com/2542707",
+            "https://bugzilla.redhat.com/2553656",
+            "https://bugzilla.redhat.com/2553677",
+            "https://bugzilla.redhat.com/2553678",
+            "https://bugzilla.redhat.com/2553679",
+            "https://bugzilla.redhat.com/2558973",
+            "https://bugzilla.redhat.com/2559870",
+            "https://bugzilla.redhat.com/2559873",
+            "https://bugzilla.redhat.com/2559875",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2542700",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2542707",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2553656",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2553677",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2553678",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2553679",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2558973",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2559870",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2559873",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2559875",
+            "https://cna.openjsf.org/security-advisories.html",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102276",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102278",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105482",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105483",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106069",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-109383",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-109829",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-109869",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111497",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-87018",
+            "https://errata.almalinux.org/9/ALSA-2026-98522.html",
+            "https://errata.rockylinux.org/RLSA-2026:98522",
+            "https://github.com/nodejs/undici",
+            "https://github.com/nodejs/undici/commit/26c2bfb3def0",
+            "https://github.com/nodejs/undici/commit/26c2bfb3def0b67241ce878e80657ed5d6c3efa8",
+            "https://github.com/nodejs/undici/commit/b20b82ad80a405a12b6ce1f341bcd418de390aa0",
+            "https://github.com/nodejs/undici/releases/tag/v7.30.1",
+            "https://github.com/nodejs/undici/releases/tag/v8.12.2",
+            "https://github.com/nodejs/undici/security/advisories/GHSA-4w7w-5xrc-9h26",
+            "https://linux.oracle.com/cve/CVE-2026-109829.html",
+            "https://linux.oracle.com/errata/ELSA-2026-98619.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-109829",
+            "https://www.cve.org/CVERecord?id=CVE-2026-109829"
+          ],
+          "PublishedDate": "2026-10-15T19:17:21.513Z",
+          "LastModifiedDate": "2026-10-19T20:45:43.39Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-109869",
+          "VendorIDs": [
+            "GHSA-xjj6-f33q-929c"
+          ],
+          "PkgID": "undici@8.11.2",
+          "PkgName": "undici",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/undici@8.11.2",
+            "UID": "8c537dc10ea55cfe"
+          },
+          "InstalledVersion": "8.11.2",
+          "FixedVersion": "6.29.1, 7.30.1, 8.12.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-109869",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:540f05af6a166f1ca918f5a100b69ddcce5ca3b434f4e5144d8bc0eb17eca4b1",
+          "Title": "undici: undici: Denial of Service via unhandled stream error on excessive content encodings",
+          "Description": "undici is an HTTP client library for Node.js. In versions 6.23.0 through 6.29.0, 7.18.0 through 7.30.0, and 8.0.0 through 8.12.1, its fetch() implementation crashes the Node.js process when a malicious server returns a response with more than five content codings and closes the connection before sending the body. undici rejects such responses because of a content-encoding limit, but it created the internal response stream before that check and returned without attaching an error listener or aborting the request, so the early close surfaces a content-length mismatch on the orphaned stream, which Node.js treats as an unhandled error and terminates the process. A remote, unauthenticated server can trigger this with a single response, even when the application correctly catches the fetch() rejection, resulting in a denial of service. The issue is fixed in undici 6.29.1, 7.30.1, and 8.12.2, and users should upgrade to one of those versions or later. There is no workaround.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-248",
+            "CWE-459"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "ghsa": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 3,
+            "rocky": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:98522",
+            "https://access.redhat.com/security/cve/CVE-2026-109869",
+            "https://bugzilla.redhat.com/2542700",
+            "https://bugzilla.redhat.com/2542707",
+            "https://bugzilla.redhat.com/2553656",
+            "https://bugzilla.redhat.com/2553677",
+            "https://bugzilla.redhat.com/2553678",
+            "https://bugzilla.redhat.com/2553679",
+            "https://bugzilla.redhat.com/2558973",
+            "https://bugzilla.redhat.com/2559870",
+            "https://bugzilla.redhat.com/2559873",
+            "https://bugzilla.redhat.com/2559875",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2542700",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2542707",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2553656",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2553677",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2553678",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2553679",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2558973",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2559870",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2559873",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2559875",
+            "https://cna.openjsf.org/security-advisories.html",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102276",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102278",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105482",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105483",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106069",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-109383",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-109829",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-109869",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111497",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-87018",
+            "https://errata.almalinux.org/9/ALSA-2026-98522.html",
+            "https://errata.rockylinux.org/RLSA-2026:98522",
+            "https://github.com/nodejs/undici",
+            "https://github.com/nodejs/undici/commit/07ded4941b1e72afec862958c3b8ddf468f3b429",
+            "https://github.com/nodejs/undici/commit/1325a87dfb3492f8e87e6b0a84b3bda4e82e3436",
+            "https://github.com/nodejs/undici/commit/b5084c7dc239",
+            "https://github.com/nodejs/undici/commit/b5084c7dc239172d75c336b1cd51ddac023938a5",
+            "https://github.com/nodejs/undici/releases/tag/v6.29.1",
+            "https://github.com/nodejs/undici/releases/tag/v7.30.1",
+            "https://github.com/nodejs/undici/releases/tag/v8.12.2",
+            "https://github.com/nodejs/undici/security/advisories/GHSA-xjj6-f33q-929c",
+            "https://linux.oracle.com/cve/CVE-2026-109869.html",
+            "https://linux.oracle.com/errata/ELSA-2026-98619.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-109869",
+            "https://www.cve.org/CVERecord?id=CVE-2026-109869"
+          ],
+          "PublishedDate": "2026-10-15T19:17:21.77Z",
+          "LastModifiedDate": "2026-10-19T20:45:20.34Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-87018",
+          "VendorIDs": [
+            "GHSA-qrxm-fqhp-jwvm"
+          ],
+          "PkgID": "undici@8.11.2",
+          "PkgName": "undici",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/undici@8.11.2",
+            "UID": "8c537dc10ea55cfe"
+          },
+          "InstalledVersion": "8.11.2",
+          "FixedVersion": "6.29.1, 7.30.1, 8.12.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-87018",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:635fb4116f9f6cbeba3b310ff5c892ebd45ac94a568613e79908b173746f6cfc",
+          "Title": "undici: undici: Denial of Service via TLS renegotiation with mismatched certificate",
+          "Description": "undici is an HTTP client library for Node.js. In versions 4.2.1 through 6.29.0, 7.0.0 through 7.30.0, and 8.0.0 through 8.12.1, the client process crashes when a TLS 1.2 server renegotiates after the connection is established and presents a different, CA-trusted certificate whose hostname does not match the requested host. Node.js re-runs hostname verification on the renegotiated handshake and destroys the socket with a certificate-altname error, but undici's established-socket error handler asserted that this error code could never occur, so the peer-controlled error became an uncaught assertion that terminates the Node.js process, affecting both the HTTP/1.1 and HTTP/2 paths. A malicious or compromised HTTPS endpoint reached through undici or the global fetch() can crash the client with a single server-initiated renegotiation, taking down all in-flight requests and background work in the process, and exploitation needs no CA compromise because the attacker controls the endpoint and can present two ordinary valid certificates. Only TLS 1.2 is affected, since TLS 1.3 does not support renegotiation. The issue is fixed in undici 6.29.1, 7.30.1, and 8.12.2, and users should upgrade to one of those versions or later. As a workaround, restrict outbound connections to TLS 1.3 so renegotiation cannot occur, when the target endpoints support it.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-248",
+            "CWE-617"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "ghsa": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 3,
+            "rocky": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:98522",
+            "https://access.redhat.com/security/cve/CVE-2026-87018",
+            "https://bugzilla.redhat.com/2542700",
+            "https://bugzilla.redhat.com/2542707",
+            "https://bugzilla.redhat.com/2553656",
+            "https://bugzilla.redhat.com/2553677",
+            "https://bugzilla.redhat.com/2553678",
+            "https://bugzilla.redhat.com/2553679",
+            "https://bugzilla.redhat.com/2558973",
+            "https://bugzilla.redhat.com/2559870",
+            "https://bugzilla.redhat.com/2559873",
+            "https://bugzilla.redhat.com/2559875",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2542700",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2542707",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2553656",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2553677",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2553678",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2553679",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2558973",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2559870",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2559873",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2559875",
+            "https://cna.openjsf.org/security-advisories.html",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102276",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102278",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105482",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105483",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106069",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-109383",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-109829",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-109869",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111497",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-87018",
+            "https://errata.almalinux.org/9/ALSA-2026-98522.html",
+            "https://errata.rockylinux.org/RLSA-2026:98522",
+            "https://github.com/nodejs/undici",
+            "https://github.com/nodejs/undici/commit/12cfd96c3f430897656e3edc1c5e02be8c1cd309",
+            "https://github.com/nodejs/undici/commit/b40fbfc0651703cf9fa9f6ced68b679f28d8bb28",
+            "https://github.com/nodejs/undici/commit/e257e9f8fb42eedd50727b9cf65e548c8925e4a8",
+            "https://github.com/nodejs/undici/releases/tag/v6.29.1",
+            "https://github.com/nodejs/undici/releases/tag/v7.30.1",
+            "https://github.com/nodejs/undici/releases/tag/v8.12.2",
+            "https://github.com/nodejs/undici/security/advisories/GHSA-qrxm-fqhp-jwvm",
+            "https://linux.oracle.com/cve/CVE-2026-87018.html",
+            "https://linux.oracle.com/errata/ELSA-2026-98619.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-87018",
+            "https://www.cve.org/CVERecord?id=CVE-2026-87018"
+          ],
+          "PublishedDate": "2026-10-15T19:17:46.6Z",
+          "LastModifiedDate": "2026-10-19T20:41:16.643Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-109841",
+          "VendorIDs": [
+            "GHSA-f72v-6w45-q472"
+          ],
+          "PkgID": "undici@8.11.2",
+          "PkgName": "undici",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/undici@8.11.2",
+            "UID": "8c537dc10ea55cfe"
+          },
+          "InstalledVersion": "8.11.2",
+          "FixedVersion": "7.30.1, 8.12.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-109841",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:b6792a4f550a5c6825afda9fb4e9644afd39cbee98e924c920f0b2f1e059dd51",
+          "Title": "undici: undici: Subresource Integrity bypass via non-lowercase algorithm tokens",
+          "Description": "undici is an HTTP client library for Node.js. In versions 7.15.0 through 7.30.0 and 8.0.0 through 8.12.1, its fetch() implementation verifies Subresource Integrity metadata by matching the algorithm token against a lowercase-only set, even though the SRI specification defines the token by its ASCII-lowercase form, so a valid but non-lowercase token such as an uppercase or mixed-case SHA256 is treated as unknown and skipped. When no recognized algorithm remains, undici treats the integrity list as empty and accepts the response, so a server returning a body that does not match the pinned digest passes the check. An attacker who controls only the response body can therefore deliver attacker-controlled bytes to an application that pinned a valid uppercase or mixed-case SRI token, with no integrity error, affecting response integrity only. The issue is fixed in undici 7.30.1 and 8.12.2, which normalize the algorithm token to ASCII lowercase before validation, and users should upgrade to one of those versions or later. As a workaround, use lowercase algorithm tokens such as sha256, sha384, or sha512 in integrity metadata.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-178"
+          ],
+          "VendorSeverity": {
+            "amazon": 3,
+            "ghsa": 2,
+            "nvd": 3,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N",
+              "V3Score": 5.9
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N",
+              "V3Score": 5.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-109841",
+            "https://cna.openjsf.org/security-advisories.html",
+            "https://github.com/nodejs/undici",
+            "https://github.com/nodejs/undici/commit/18bc8a1e09d15bc45815154a289dcf6fd5254d00",
+            "https://github.com/nodejs/undici/commit/4f7ef6806e53",
+            "https://github.com/nodejs/undici/commit/4f7ef6806e532ab9e29ccd6229b1b9d241e1b1f0",
+            "https://github.com/nodejs/undici/releases/tag/v7.30.1",
+            "https://github.com/nodejs/undici/releases/tag/v8.12.2",
+            "https://github.com/nodejs/undici/security/advisories/GHSA-f72v-6w45-q472",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-109841",
+            "https://www.cve.org/CVERecord?id=CVE-2026-109841"
+          ],
+          "PublishedDate": "2026-10-15T19:17:21.64Z",
+          "LastModifiedDate": "2026-10-19T20:45:30.84Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-109924",
+          "VendorIDs": [
+            "GHSA-4qv8-2p9j-2685"
+          ],
+          "PkgID": "undici@8.11.2",
+          "PkgName": "undici",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/undici@8.11.2",
+            "UID": "8c537dc10ea55cfe"
+          },
+          "InstalledVersion": "8.11.2",
+          "FixedVersion": "6.29.1, 7.30.1, 8.12.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-109924",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:b236deb2341b3fb79a549ca2d3b2638dade4a54e31adfa52d6790e8547fd5691",
+          "Title": "undici: undici: Denial of Service via memory exhaustion in EventSource client",
+          "Description": "undici is an HTTP client library for Node.js. In versions 6.5.0 through 6.29.0, 7.0.0 through 7.30.0, and 8.0.0 through 8.12.1, its EventSource client can be driven to exhaust process memory by a malicious or compromised Server-Sent Events peer. By sending millions of tiny completed data fields with no blank event separator, or a single unfinished line split across many chunks, the parser retains a growing amount of per-field and per-chunk state that the byte-based maxEventSize and maxResponseSize limits do not bound, and because maxResponseSize is enforced on the compressed body before decompression, a small compressed response can expand into enough retained memory to terminate the process. An application only needs to maintain an EventSource connection to an untrusted peer, which controls only the response, and availability is the only impact. The issue is fixed in undici 6.29.1, 7.30.1, and 8.12.2, which bound the retained parser state independently of the byte limits, and users should upgrade to one of those versions or later. There is no workaround.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "VendorSeverity": {
+            "amazon": 3,
+            "ghsa": 2,
+            "nvd": 3,
+            "photon": 3,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-109924",
+            "https://cna.openjsf.org/security-advisories.html",
+            "https://github.com/nodejs/undici",
+            "https://github.com/nodejs/undici/commit/299162740d5f39120092277e70efacb4d151c1c6",
+            "https://github.com/nodejs/undici/commit/789ef26461c",
+            "https://github.com/nodejs/undici/commit/789ef26461c648480433846607154f52d74ec9ab",
+            "https://github.com/nodejs/undici/commit/c43b23fdc6b37e1283d4347408bb16800f867d9e",
+            "https://github.com/nodejs/undici/releases/tag/v6.29.1",
+            "https://github.com/nodejs/undici/releases/tag/v7.30.1",
+            "https://github.com/nodejs/undici/releases/tag/v8.12.2",
+            "https://github.com/nodejs/undici/security/advisories/GHSA-4qv8-2p9j-2685",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-109924",
+            "https://www.cve.org/CVERecord?id=CVE-2026-109924"
+          ],
+          "PublishedDate": "2026-10-15T19:17:22.18Z",
+          "LastModifiedDate": "2026-10-19T20:45:00.433Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-109932",
+          "VendorIDs": [
+            "GHSA-9fm3-97px-rjf6"
+          ],
+          "PkgID": "undici@8.11.2",
+          "PkgName": "undici",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/undici@8.11.2",
+            "UID": "8c537dc10ea55cfe"
+          },
+          "InstalledVersion": "8.11.2",
+          "FixedVersion": "6.29.1, 7.30.1, 8.12.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-109932",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:2d504556c8901eb834f9b5893c27f982adb22d2179fea261961a172780d3bf0e",
+          "Title": "undici: undici: Denial of Service via unbounded WebSocket PONG buffering",
+          "Description": "undici is an HTTP client library for Node.js. In versions 5.15.0 through 6.29.0, 7.0.0 through 7.30.0, and 8.0.0 through 8.12.1, its WebSocket client, including the bundled WebSocket exposed by Node.js, can be driven to exhaust process memory by a malicious or compromised WebSocket server. For every PING frame received, the client automatically writes a PONG response and ignores the backpressure signal from the socket write, so a server that streams small PING frames while never reading the client's PONGs makes the outbound write queue and heap grow without bound until the Node.js process runs out of memory and terminates. The attack is remote and unauthenticated, needs only a normal WebSocket connection, and is asymmetric, since small inbound PINGs produce a much larger retained outbound queue, with availability the only impact. The issue is fixed in undici 6.29.1, 7.30.1, and 8.12.2, which pause WebSocket frame parsing when the automatic PONG response hits socket backpressure and resume on drain, bounding the outbound queue, and users should upgrade to one of those versions or later. There is no workaround.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-400",
+            "CWE-405",
+            "CWE-770"
+          ],
+          "VendorSeverity": {
+            "amazon": 3,
+            "ghsa": 2,
+            "nvd": 3,
+            "photon": 3,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-109932",
+            "https://cna.openjsf.org/security-advisories.html",
+            "https://github.com/nodejs/undici",
+            "https://github.com/nodejs/undici/commit/39f93e142df03e559fe7c3d1fc7fba9beee2c185",
+            "https://github.com/nodejs/undici/commit/53944624462b6797560288c55dbd8c66857bb495",
+            "https://github.com/nodejs/undici/commit/b217373bb024cd93f85eb5b3ffd25684855f60f8",
+            "https://github.com/nodejs/undici/releases/tag/v6.29.1",
+            "https://github.com/nodejs/undici/releases/tag/v7.30.1",
+            "https://github.com/nodejs/undici/releases/tag/v8.12.2",
+            "https://github.com/nodejs/undici/security/advisories/GHSA-9fm3-97px-rjf6",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-109932",
+            "https://www.cve.org/CVERecord?id=CVE-2026-109932"
+          ],
+          "PublishedDate": "2026-10-15T19:17:22.3Z",
+          "LastModifiedDate": "2026-10-19T20:44:42.247Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-87029",
+          "VendorIDs": [
+            "GHSA-55wc-3pg8-jfw6"
+          ],
+          "PkgID": "undici@8.11.2",
+          "PkgName": "undici",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/undici@8.11.2",
+            "UID": "8c537dc10ea55cfe"
+          },
+          "InstalledVersion": "8.11.2",
+          "FixedVersion": "7.30.1, 8.12.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-87029",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:1af7e04052a7ae42ed3f345d2621ba655455b2b14d6dc29761081b494c9ea36c",
+          "Title": "undici: undici: Denial of Service via unhandled exception in decompress interceptor",
+          "Description": "undici is an HTTP client library for Node.js. In versions 7.15.0 through 7.30.0 and 8.0.0 through 8.12.1, its decompress interceptor forwards decompressed response data to the downstream handler from zlib stream event callbacks without catching exceptions those callbacks may throw, and while undici's engine converts a synchronous throw from a downstream handler into a per-request failure, that protection is absent when the throw happens asynchronously from a zlib callback. As a result, a downstream handler that throws by design, such as the built-in dump interceptor which throws when a response exceeds its configured maximum size, escapes as an uncaught exception that terminates the Node.js process. A malicious or compromised HTTP server can crash any client that composes the decompress interceptor with such a handler by returning a small compressed body that decompresses to more than the configured limit, so only the decompressed size matters and the bytes on the wire stay tiny. The issue is fixed in undici 7.30.1 and 8.12.2, and users should upgrade to one of those versions or later. As a workaround, avoid composing the decompress interceptor with a response handler that throws during response processing until upgrading.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-248"
+          ],
+          "VendorSeverity": {
+            "amazon": 3,
+            "ghsa": 2,
+            "nvd": 3,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-87029",
+            "https://cna.openjsf.org/security-advisories.html",
+            "https://github.com/nodejs/undici",
+            "https://github.com/nodejs/undici/commit/63cba7712ca012b2603c6aeeb4c72d8692332cd0",
+            "https://github.com/nodejs/undici/commit/f851f315db1f2acce0ea668f88d9d0fa61c8420c",
+            "https://github.com/nodejs/undici/releases/tag/v7.30.1",
+            "https://github.com/nodejs/undici/releases/tag/v8.12.2",
+            "https://github.com/nodejs/undici/security/advisories/GHSA-55wc-3pg8-jfw6",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-87029",
+            "https://www.cve.org/CVERecord?id=CVE-2026-87029"
+          ],
+          "PublishedDate": "2026-10-15T19:17:47.05Z",
+          "LastModifiedDate": "2026-10-19T20:41:00.667Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112942",
+          "VendorIDs": [
+            "GHSA-587h-7wmj-h5pm"
+          ],
+          "PkgID": "vite@8.3.2",
+          "PkgName": "vite",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/vite@8.3.2",
+            "UID": "85f0761bc15539be"
+          },
+          "InstalledVersion": "8.3.2",
+          "FixedVersion": "8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112942",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:4ad4c073d04593754cca0f1b4fdcd71cd1608264783350bca42012f0ff9bbcde",
+          "Title": "launch-editor: launch-editor: Command injection via improper file path validation",
+          "Description": "launch-editor allows users to open files with line numbers in editor from Node.js. Prior to 2.14.2, launch-editor-middleware processes an attacker-controlled Windows file argument where the file argument ends in a parent-directory component plus a line-and-column suffix: the path is resolved while the suffix is still present, and launch-editor removes the suffix before its existsSync check, leaving the existing parent directory for existsSync and allowing the attacker-controlled file argument to pass filename existence validation without requiring the malicious filename to exist. The bypass can lead to OS command injection when combined with the separately described Windows percent-expansion flaw. This issue is fixed in version 2.14.2.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-77"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+              "V40Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+              "V3Score": 8.8
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112942",
+            "https://github.com/vitejs/launch-editor",
+            "https://github.com/vitejs/launch-editor/commit/f13cd835d4b8e860b1d4d080ad8a490cc2463679",
+            "https://github.com/vitejs/launch-editor/releases/tag/v2.14.2",
+            "https://github.com/vitejs/launch-editor/security/advisories/GHSA-587h-7wmj-h5pm",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112942",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112942"
+          ],
+          "PublishedDate": "2026-10-20T15:17:17.23Z",
+          "LastModifiedDate": "2026-10-21T16:17:15.207Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112943",
+          "VendorIDs": [
+            "GHSA-698v-4r3x-3vcv"
+          ],
+          "PkgID": "vite@8.3.2",
+          "PkgName": "vite",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/vite@8.3.2",
+            "UID": "85f0761bc15539be"
+          },
+          "InstalledVersion": "8.3.2",
+          "FixedVersion": "8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112943",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:3e41e668f44e2fe67fa5c72e34665b187e6ab9c4621338c9832febc2c2f09c16",
+          "Title": "launch-editor: launch-editor: Arbitrary code execution via improper argument escaping on Windows",
+          "Description": "launch-editor allows users to open files with line numbers in editor from Node.js. Prior to 2.14.2, launch-editor did not escape % on Windows when passing an argument to cmd. When an environment variable contained a malicious value, it was possible that that content to be executed. This vulnerability is fixed in 2.14.2.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-78"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+              "V40Score": 6.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 8.1
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112943",
+            "https://github.com/vitejs/launch-editor",
+            "https://github.com/vitejs/launch-editor/commit/3c2f9bf2ff8fe63d056a8f9cc52d825b66ca79fc",
+            "https://github.com/vitejs/launch-editor/pull/155",
+            "https://github.com/vitejs/launch-editor/releases/tag/v2.14.2",
+            "https://github.com/vitejs/launch-editor/security/advisories/GHSA-698v-4r3x-3vcv",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112943",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112943"
+          ],
+          "PublishedDate": "2026-10-20T15:17:17.643Z",
+          "LastModifiedDate": "2026-10-20T19:55:49.343Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112944",
+          "VendorIDs": [
+            "GHSA-r825-w8mm-5pxw"
+          ],
+          "PkgID": "vite@8.3.2",
+          "PkgName": "vite",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/vite@8.3.2",
+            "UID": "85f0761bc15539be"
+          },
+          "InstalledVersion": "8.3.2",
+          "FixedVersion": "8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112944",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:566212b05042c60caa33547339c1084326b86bd439a0055e8e1e5f10cdd58b0c",
+          "Title": "launch-editor: launch-editor: Arbitrary command execution via improper filename handling",
+          "Description": "launch-editor allows users to open files with line numbers in editor from Node.js. Prior to 2.14.2, when an attacker can create a filesystem entry beginning with plus or minus in the working directory, an affected editor is selected, and the path can remain relative or is converted to a relative WSL path, launchEditor forwards the path without forcing it to be interpreted as a positional filename. Editor option parsing then treats the attacker-controlled filename as a command-line flag, which can cause unintended file overwrite or arbitrary command execution by the selected editor. The affected editors are Vim and gVim, MacVim, Emacs and Emacsclient, and Notepad++ when a plugin exposes dangerous operations; WSL path conversion keeps Vite and newer middleware callers exposed. This issue is fixed in version 2.14.2.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-88"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+              "V40Score": 6.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+              "V3Score": 6.7
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112944",
+            "https://github.com/vitejs/launch-editor",
+            "https://github.com/vitejs/launch-editor/commit/f6e6701bb1f16f2dd242b321374f1b6cca6eb6d4",
+            "https://github.com/vitejs/launch-editor/pull/156",
+            "https://github.com/vitejs/launch-editor/releases/tag/v2.14.2",
+            "https://github.com/vitejs/launch-editor/security/advisories/GHSA-r825-w8mm-5pxw",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112944",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112944"
+          ],
+          "PublishedDate": "2026-10-20T15:17:17.793Z",
+          "LastModifiedDate": "2026-10-20T19:55:49.343Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112946",
+          "VendorIDs": [
+            "GHSA-rq7h-c2jc-7f22"
+          ],
+          "PkgID": "vite@8.3.2",
+          "PkgName": "vite",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/vite@8.3.2",
+            "UID": "85f0761bc15539be"
+          },
+          "InstalledVersion": "8.3.2",
+          "FixedVersion": "8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112946",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:e79cd64cb9659db90bf420c6d23e3ba4cf27e89902804e626bcaba8abb83a57c",
+          "Title": "vite: Vite: Information disclosure via improper module path handling",
+          "Description": "Vite is a frontend tooling framework for JavaScript. Prior to 6.4.4, 7.3.7, 8.1.6, 8.2.4, and 8.3.3, import analysis can record a root-relative browser URL in safeModulePaths instead of the cleaned resolved module identifier. On a network-accessible, non-Windows development server, an imported project file whose URL matches an absolute host path can authorize a later raw-filesystem request for that host file, provided server.fs.deny does not block it. The request can disclose the matching file outside the project root, but it does not allow arbitrary path traversal because the host path must correspond to a project-relative URL authorized by the application graph. This issue is fixed in versions 6.4.4, 7.3.7, 8.1.6, 8.2.4, and 8.3.3.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-22",
+            "CWE-284"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+              "V40Score": 6.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+              "V3Score": 3.7
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112946",
+            "https://github.com/vitejs/vite",
+            "https://github.com/vitejs/vite/commit/170b92791421bcd484f7325936d989a82d6bd4aa",
+            "https://github.com/vitejs/vite/commit/45c0e3392a298626955a0ab93a8e51232daac721",
+            "https://github.com/vitejs/vite/commit/c3e06f92e969952466b4e2f5801e85e1e00cd905",
+            "https://github.com/vitejs/vite/commit/e570d8d016096b5f8f6f09808376ca6cf73f27d0",
+            "https://github.com/vitejs/vite/commit/f0d76c7da13d5e794807b82f0b86c1931a8438e3",
+            "https://github.com/vitejs/vite/pull/23656",
+            "https://github.com/vitejs/vite/security/advisories/GHSA-rq7h-c2jc-7f22",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112946",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112946"
+          ],
+          "PublishedDate": "2026-10-20T16:17:05.21Z",
+          "LastModifiedDate": "2026-10-20T19:56:45.543Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112947",
+          "VendorIDs": [
+            "GHSA-vfpm-58rq-9qcg"
+          ],
+          "PkgID": "vite@8.3.2",
+          "PkgName": "vite",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/vite@8.3.2",
+            "UID": "85f0761bc15539be"
+          },
+          "InstalledVersion": "8.3.2",
+          "FixedVersion": "8.3.3, 8.2.4",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112947",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:8d27a71adc8dc3cdf1445f8eb9a86926f775f99fa10fe2a01be4e0fa0216d093",
+          "Title": "vite: vite: Information disclosure via crafted WebAssembly query parameter",
+          "Description": "Vite is a frontend tooling framework for JavaScript. From 8.2.0 until 8.2.4 and 8.3.3, the first 4 bytes of files outside of server.fs setting can be returned to the browser by a request containing ?vite-wasm-instance. Requests containing the ?vite-wasm-instance query are handled by the internal Wasm plugin's load hook. The hook removes the query and reads the resulting path directly from disk, but the server.fs checks were not applied. After reading the file, Vite attempts to parse it as WebAssembly. When that parse fails, Node and deno throws an error that contains the first 4 bytes of the file. This vulnerability is fixed in 8.2.4 and 8.3.3.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-22",
+            "CWE-200",
+            "CWE-209"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+              "V40Score": 6.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+              "V3Score": 5.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112947",
+            "https://github.com/vitejs/vite",
+            "https://github.com/vitejs/vite/commit/b6c6d2fb3f853aab4092dc25f0d6816a96c23dff",
+            "https://github.com/vitejs/vite/commit/ba8b7ab43b4afa5d0292ab4b6e3a7b5033cc9c73",
+            "https://github.com/vitejs/vite/pull/23655",
+            "https://github.com/vitejs/vite/security/advisories/GHSA-vfpm-58rq-9qcg",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112947",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112947"
+          ],
+          "PublishedDate": "2026-10-20T16:17:05.37Z",
+          "LastModifiedDate": "2026-10-21T16:17:15.32Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112945",
+          "VendorIDs": [
+            "GHSA-9jrq-w75r-8gcw"
+          ],
+          "PkgID": "vite@8.3.2",
+          "PkgName": "vite",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/vite@8.3.2",
+            "UID": "85f0761bc15539be"
+          },
+          "InstalledVersion": "8.3.2",
+          "FixedVersion": "8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112945",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:b53e7a7e1fd1161cc73f872767cf73f9237a9803ffd5860479920ff3c47f5974",
+          "Title": "vite: vite: Arbitrary script execution via improper URL handling during HTML transformation",
+          "Description": "Vite is a frontend tooling framework for JavaScript. Prior to 6.4.4, 7.3.7, 8.1.6, 8.2.4, and 8.3.3, applications using custom middleware are vulnerable when they pass an unchanged browser request URL to server.transformIndexHtml. getHtmlFilename uses the query-bearing request URL to resolve an existing local file while preserving attacker-supplied leading slashes in the generated proxy module URL. If the transformed HTML contains an inline module script and a victim browser loads the crafted development-server page, the leading double slash makes the browser fetch and execute an attacker-controlled module in the Vite-served page. This execution can expose sensitive page data or permit critical actions available to the affected application. This issue is fixed in versions 6.4.4, 7.3.7, 8.1.6, 8.2.4, and 8.3.3.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-80"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+              "V40Score": 2.1
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+              "V3Score": 6.1
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112945",
+            "https://github.com/vitejs/vite",
+            "https://github.com/vitejs/vite/commit/7dafd8e56f152403a3230608fa4005273c2e9e17",
+            "https://github.com/vitejs/vite/pull/23653",
+            "https://github.com/vitejs/vite/security/advisories/GHSA-9jrq-w75r-8gcw",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112945",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112945"
+          ],
+          "PublishedDate": "2026-10-20T16:17:05.043Z",
+          "LastModifiedDate": "2026-10-28T15:17:03.2Z"
+        }
+      ]
+    }
+  ]
+}

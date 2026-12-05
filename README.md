@@ -93,3 +93,5 @@ React запускается отдельно, как описано выше.
 [GitHub Actions](.github/workflows/ci.yml) собирает API и React и запускает тесты.
 В артефакте `test-results` сохраняются отчёты тестов и `commit.txt` с проверенным коммитом.
 [Результаты S08](CONTRIBUTIONS.md#s08--сборка-тесты-и-стенд).
+
+[Результаты S11: зависимости и контейнерный образ](docs/S11_DEPENDENCY_SCAN.md).
