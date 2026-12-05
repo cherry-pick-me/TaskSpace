@@ -1,3 +1,4 @@
+/docs/evidence/s11/latest/
 **/bin/
 **/obj/
 **/App_Data/
@@ -18,4 +19,3 @@ web/dist/
 !.env.example
 /docs/evidence/s08/
 
-/docs/evidence/s11/latest/
