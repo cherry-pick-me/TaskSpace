@@ -1,0 +1,4267 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.2"
+  },
+  "ReportID": "01a247b0-9a09-72b3-a373-9b4ed9f80916",
+  "CreatedAt": "2026-12-05T19:31:25.833178514Z",
+  "ArtifactName": "/src",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "src/TaskSpace.Api/packages.lock.json",
+      "Class": "lang-pkgs",
+      "Type": "nuget",
+      "Packages": [
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Sqlite@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Sqlite",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Sqlite@10.0.12",
+            "UID": "97a3910b606b9a71"
+          },
+          "Version": "10.0.12",
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Sqlite.Core@10.0.12",
+            "Microsoft.Extensions.DependencyModel@10.0.12",
+            "SQLitePCLRaw.bundle_e_sqlite3@2.1.12",
+            "SQLitePCLRaw.core@2.1.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 5,
+              "EndLine": 16
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Data.Sqlite.Core@10.0.12",
+          "Name": "Microsoft.Data.Sqlite.Core",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.12",
+            "UID": "9af525da7249d473"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "SQLitePCLRaw.core@2.1.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 17,
+              "EndLine": 24
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore@10.0.12",
+            "UID": "3d076743d3107439"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Abstractions@10.0.12",
+            "Microsoft.EntityFrameworkCore.Analyzers@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 25,
+              "EndLine": 33
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Abstractions@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Abstractions@10.0.12",
+            "UID": "32516e0c73eaaacf"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 34,
+              "EndLine": 38
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Analyzers@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Analyzers",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Analyzers@10.0.12",
+            "UID": "3ae7aac7e0b8d791"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 39,
+              "EndLine": 43
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Relational@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Relational",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Relational@10.0.12",
+            "UID": "cc3ceb77552bf57c"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 44,
+              "EndLine": 51
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Sqlite.Core@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Sqlite.Core",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Sqlite.Core@10.0.12",
+            "UID": "f9cf6eb78d3020ed"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "SQLitePCLRaw.core@2.1.12",
+            "Microsoft.Data.Sqlite.Core@10.0.12",
+            "Microsoft.EntityFrameworkCore.Relational@10.0.12",
+            "Microsoft.Extensions.DependencyModel@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 52,
+              "EndLine": 62
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.DependencyModel@10.0.12",
+          "Name": "Microsoft.Extensions.DependencyModel",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.DependencyModel@10.0.12",
+            "UID": "e2ed221165bd6b4b"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 63,
+              "EndLine": 67
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "SQLitePCLRaw.bundle_e_sqlite3@2.1.12",
+          "Name": "SQLitePCLRaw.bundle_e_sqlite3",
+          "Identifier": {
+            "PURL": "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.12",
+            "UID": "c54013ef87958b1"
+          },
+          "Version": "2.1.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "SQLitePCLRaw.lib.e_sqlite3@2.1.12",
+            "SQLitePCLRaw.provider.e_sqlite3@2.1.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 68,
+              "EndLine": 76
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "SQLitePCLRaw.core@2.1.12",
+          "Name": "SQLitePCLRaw.core",
+          "Identifier": {
+            "PURL": "pkg:nuget/SQLitePCLRaw.core@2.1.12",
+            "UID": "9b91d2f4e50b1a65"
+          },
+          "Version": "2.1.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 77,
+              "EndLine": 81
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "SQLitePCLRaw.lib.e_sqlite3@2.1.12",
+          "Name": "SQLitePCLRaw.lib.e_sqlite3",
+          "Identifier": {
+            "PURL": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.12",
+            "UID": "94a0b221a71358b6"
+          },
+          "Version": "2.1.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 82,
+              "EndLine": 86
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "SQLitePCLRaw.provider.e_sqlite3@2.1.12",
+          "Name": "SQLitePCLRaw.provider.e_sqlite3",
+          "Identifier": {
+            "PURL": "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.12",
+            "UID": "4c72b0cd272d5473"
+          },
+          "Version": "2.1.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "SQLitePCLRaw.core@2.1.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 87,
+              "EndLine": 94
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        }
+      ]
+    },
+    {
+      "Target": "tests/TaskSpace.Api.Tests/packages.lock.json",
+      "Class": "lang-pkgs",
+      "Type": "nuget",
+      "Packages": [
+        {
+          "ID": "Microsoft.AspNetCore.Mvc.Testing@10.0.12",
+          "Name": "Microsoft.AspNetCore.Mvc.Testing",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.AspNetCore.Mvc.Testing@10.0.12",
+            "UID": "55a3f118ac06901a"
+          },
+          "Version": "10.0.12",
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.AspNetCore.TestHost@10.0.12",
+            "Microsoft.Extensions.DependencyModel@10.0.12",
+            "Microsoft.Extensions.Hosting@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 5,
+              "EndLine": 15
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.NET.Test.Sdk@18.10.1",
+          "Name": "Microsoft.NET.Test.Sdk",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.NET.Test.Sdk@18.10.1",
+            "UID": "c2e7e2867ec071ee"
+          },
+          "Version": "18.10.1",
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.CodeCoverage@18.10.1",
+            "Microsoft.TestPlatform.TestHost@18.10.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 16,
+              "EndLine": 25
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit@2.9.3",
+          "Name": "xunit",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit@2.9.3",
+            "UID": "69cd6589945089a9"
+          },
+          "Version": "2.9.3",
+          "Relationship": "direct",
+          "DependsOn": [
+            "xunit.assert@2.9.3",
+            "xunit.core@2.9.3",
+            "xunit.analyzers@1.18.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 26,
+              "EndLine": 36
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.runner.visualstudio@4.0.0",
+          "Name": "xunit.runner.visualstudio",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.runner.visualstudio@4.0.0",
+            "UID": "a15d4d3fb5fb5206"
+          },
+          "Version": "4.0.0",
+          "Relationship": "direct",
+          "Locations": [
+            {
+              "StartLine": 37,
+              "EndLine": 42
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.AspNetCore.TestHost@10.0.12",
+          "Name": "Microsoft.AspNetCore.TestHost",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.AspNetCore.TestHost@10.0.12",
+            "UID": "60be3660989693a5"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 43,
+              "EndLine": 47
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.CodeCoverage@18.10.1",
+          "Name": "Microsoft.CodeCoverage",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.CodeCoverage@18.10.1",
+            "UID": "3ab9b534178d5602"
+          },
+          "Version": "18.10.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 48,
+              "EndLine": 52
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Data.Sqlite.Core@10.0.12",
+          "Name": "Microsoft.Data.Sqlite.Core",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.12",
+            "UID": "f450b0648beb1198"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "SQLitePCLRaw.core@2.1.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 53,
+              "EndLine": 60
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore@10.0.12",
+            "UID": "138d53f425c59146"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Caching.Memory@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12",
+            "Microsoft.EntityFrameworkCore.Abstractions@10.0.12",
+            "Microsoft.EntityFrameworkCore.Analyzers@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 61,
+              "EndLine": 71
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Abstractions@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Abstractions@10.0.12",
+            "UID": "223e49ed964c48d4"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 72,
+              "EndLine": 76
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Analyzers@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Analyzers",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Analyzers@10.0.12",
+            "UID": "802193af1619b3b6"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 77,
+              "EndLine": 81
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Relational@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Relational",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Relational@10.0.12",
+            "UID": "4d88fbae71439011"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@10.0.12",
+            "Microsoft.Extensions.Caching.Memory@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 82,
+              "EndLine": 92
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Sqlite@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Sqlite",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Sqlite@10.0.12",
+            "UID": "96d6939066ca3486"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyModel@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12",
+            "SQLitePCLRaw.bundle_e_sqlite3@2.1.12",
+            "SQLitePCLRaw.core@2.1.12",
+            "Microsoft.EntityFrameworkCore.Sqlite.Core@10.0.12",
+            "Microsoft.Extensions.Caching.Memory@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 93,
+              "EndLine": 106
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Sqlite.Core@10.0.12",
+          "Name": "Microsoft.EntityFrameworkCore.Sqlite.Core",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Sqlite.Core@10.0.12",
+            "UID": "9ee4195ce78e8db9"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "SQLitePCLRaw.core@2.1.12",
+            "Microsoft.Data.Sqlite.Core@10.0.12",
+            "Microsoft.EntityFrameworkCore.Relational@10.0.12",
+            "Microsoft.Extensions.Caching.Memory@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.DependencyModel@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 107,
+              "EndLine": 120
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Caching.Abstractions@10.0.12",
+          "Name": "Microsoft.Extensions.Caching.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Caching.Abstractions@10.0.12",
+            "UID": "76e67a93dfb11cc6"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Primitives@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 121,
+              "EndLine": 128
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Caching.Memory@10.0.12",
+          "Name": "Microsoft.Extensions.Caching.Memory",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Caching.Memory@10.0.12",
+            "UID": "dc1478c4cc72d513"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12",
+            "Microsoft.Extensions.Options@10.0.12",
+            "Microsoft.Extensions.Primitives@10.0.12",
+            "Microsoft.Extensions.Caching.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 129,
+              "EndLine": 140
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration@10.0.12",
+          "Name": "Microsoft.Extensions.Configuration",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration@10.0.12",
+            "UID": "77323390d808f70f"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.Primitives@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 141,
+              "EndLine": 149
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+          "Name": "Microsoft.Extensions.Configuration.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "UID": "90318fc695feaa8a"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Primitives@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 150,
+              "EndLine": 157
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.Binder@10.0.12",
+          "Name": "Microsoft.Extensions.Configuration.Binder",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.Binder@10.0.12",
+            "UID": "60d209c703168555"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 158,
+              "EndLine": 166
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.CommandLine@10.0.12",
+          "Name": "Microsoft.Extensions.Configuration.CommandLine",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.CommandLine@10.0.12",
+            "UID": "1d861a76b170b9d0"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 167,
+              "EndLine": 175
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.EnvironmentVariables@10.0.12",
+          "Name": "Microsoft.Extensions.Configuration.EnvironmentVariables",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.EnvironmentVariables@10.0.12",
+            "UID": "df419031aff6c2ab"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 176,
+              "EndLine": 184
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.FileExtensions@10.0.12",
+          "Name": "Microsoft.Extensions.Configuration.FileExtensions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.FileExtensions@10.0.12",
+            "UID": "c67f7ce4973b320c"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.12",
+            "Microsoft.Extensions.FileProviders.Physical@10.0.12",
+            "Microsoft.Extensions.Primitives@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 185,
+              "EndLine": 196
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.Json@10.0.12",
+          "Name": "Microsoft.Extensions.Configuration.Json",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.Json@10.0.12",
+            "UID": "ad173676e9ff9e39"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.Configuration.FileExtensions@10.0.12",
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 197,
+              "EndLine": 207
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.UserSecrets@10.0.12",
+          "Name": "Microsoft.Extensions.Configuration.UserSecrets",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.UserSecrets@10.0.12",
+            "UID": "9e37fe1569f1da8d"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.Configuration.Json@10.0.12",
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.12",
+            "Microsoft.Extensions.FileProviders.Physical@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 208,
+              "EndLine": 218
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.DependencyInjection@10.0.12",
+          "Name": "Microsoft.Extensions.DependencyInjection",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.12",
+            "UID": "50f72228ccebcf67"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 219,
+              "EndLine": 226
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+          "Name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "UID": "81b414c78be98d03"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 227,
+              "EndLine": 231
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.DependencyModel@10.0.12",
+          "Name": "Microsoft.Extensions.DependencyModel",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.DependencyModel@10.0.12",
+            "UID": "e9b523662e5b6d8d"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 232,
+              "EndLine": 236
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Diagnostics@10.0.12",
+          "Name": "Microsoft.Extensions.Diagnostics",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Diagnostics@10.0.12",
+            "UID": "40fef43f22a47643"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration@10.0.12",
+            "Microsoft.Extensions.Diagnostics.Abstractions@10.0.12",
+            "Microsoft.Extensions.Options.ConfigurationExtensions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 237,
+              "EndLine": 246
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Diagnostics.Abstractions@10.0.12",
+          "Name": "Microsoft.Extensions.Diagnostics.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Diagnostics.Abstractions@10.0.12",
+            "UID": "15aceb4ce2fef4cf"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Options@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 247,
+              "EndLine": 255
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.FileProviders.Abstractions@10.0.12",
+          "Name": "Microsoft.Extensions.FileProviders.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.FileProviders.Abstractions@10.0.12",
+            "UID": "94f684634f506bf2"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Primitives@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 256,
+              "EndLine": 263
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.FileProviders.Physical@10.0.12",
+          "Name": "Microsoft.Extensions.FileProviders.Physical",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.FileProviders.Physical@10.0.12",
+            "UID": "ebb6158cd62834eb"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.12",
+            "Microsoft.Extensions.FileSystemGlobbing@10.0.12",
+            "Microsoft.Extensions.Primitives@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 264,
+              "EndLine": 273
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.FileSystemGlobbing@10.0.12",
+          "Name": "Microsoft.Extensions.FileSystemGlobbing",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.FileSystemGlobbing@10.0.12",
+            "UID": "e1677e33cbd80250"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 274,
+              "EndLine": 278
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Hosting@10.0.12",
+          "Name": "Microsoft.Extensions.Hosting",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Hosting@10.0.12",
+            "UID": "9c594997fc795c1e"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.12",
+            "Microsoft.Extensions.Hosting.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12",
+            "Microsoft.Extensions.Logging.Debug@10.0.12",
+            "Microsoft.Extensions.Configuration.Json@10.0.12",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Diagnostics@10.0.12",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging.Configuration@10.0.12",
+            "Microsoft.Extensions.Logging.EventLog@10.0.12",
+            "Microsoft.Extensions.Logging.EventSource@10.0.12",
+            "Microsoft.Extensions.Configuration.FileExtensions@10.0.12",
+            "Microsoft.Extensions.FileProviders.Physical@10.0.12",
+            "Microsoft.Extensions.Logging.Console@10.0.12",
+            "Microsoft.Extensions.Options@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.Configuration.UserSecrets@10.0.12",
+            "Microsoft.Extensions.DependencyInjection@10.0.12",
+            "Microsoft.Extensions.Configuration@10.0.12",
+            "Microsoft.Extensions.Configuration.Binder@10.0.12",
+            "Microsoft.Extensions.Configuration.CommandLine@10.0.12",
+            "Microsoft.Extensions.Configuration.EnvironmentVariables@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 279,
+              "EndLine": 307
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Hosting.Abstractions@10.0.12",
+          "Name": "Microsoft.Extensions.Hosting.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Hosting.Abstractions@10.0.12",
+            "UID": "f5cddccb9e2785d2"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Diagnostics.Abstractions@10.0.12",
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 308,
+              "EndLine": 319
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging@10.0.12",
+          "Name": "Microsoft.Extensions.Logging",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging@10.0.12",
+            "UID": "e99af49088cb6111"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection@10.0.12",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12",
+            "Microsoft.Extensions.Options@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 320,
+              "EndLine": 329
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.Abstractions@10.0.12",
+          "Name": "Microsoft.Extensions.Logging.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.12",
+            "UID": "52a894a2382736d5"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 330,
+              "EndLine": 337
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.Configuration@10.0.12",
+          "Name": "Microsoft.Extensions.Logging.Configuration",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.Configuration@10.0.12",
+            "UID": "3a4b6c886c58fffe"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Options@10.0.12",
+            "Microsoft.Extensions.Options.ConfigurationExtensions@10.0.12",
+            "Microsoft.Extensions.Configuration@10.0.12",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.Configuration.Binder@10.0.12",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 338,
+              "EndLine": 352
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.Console@10.0.12",
+          "Name": "Microsoft.Extensions.Logging.Console",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.Console@10.0.12",
+            "UID": "d3267871292fbdea"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging.Configuration@10.0.12",
+            "Microsoft.Extensions.Options@10.0.12",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 353,
+              "EndLine": 364
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.Debug@10.0.12",
+          "Name": "Microsoft.Extensions.Logging.Debug",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.Debug@10.0.12",
+            "UID": "ae5ffd8fc028c561"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 365,
+              "EndLine": 374
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.EventLog@10.0.12",
+          "Name": "Microsoft.Extensions.Logging.EventLog",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.EventLog@10.0.12",
+            "UID": "666d905f0d688dbe"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Options@10.0.12",
+            "System.Diagnostics.EventLog@10.0.12",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 375,
+              "EndLine": 386
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.EventSource@10.0.12",
+          "Name": "Microsoft.Extensions.Logging.EventSource",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.EventSource@10.0.12",
+            "UID": "bddd78b7da4fcabe"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Options@10.0.12",
+            "Microsoft.Extensions.Primitives@10.0.12",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Logging@10.0.12",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 387,
+              "EndLine": 398
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Options@10.0.12",
+          "Name": "Microsoft.Extensions.Options",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Options@10.0.12",
+            "UID": "7eb4edf314f881"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Primitives@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 399,
+              "EndLine": 407
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Options.ConfigurationExtensions@10.0.12",
+          "Name": "Microsoft.Extensions.Options.ConfigurationExtensions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Options.ConfigurationExtensions@10.0.12",
+            "UID": "2868b19149874e72"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.12",
+            "Microsoft.Extensions.Configuration.Binder@10.0.12",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
+            "Microsoft.Extensions.Options@10.0.12",
+            "Microsoft.Extensions.Primitives@10.0.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 408,
+              "EndLine": 419
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Primitives@10.0.12",
+          "Name": "Microsoft.Extensions.Primitives",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Primitives@10.0.12",
+            "UID": "d6808c9e26202fbc"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 420,
+              "EndLine": 424
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.TestPlatform.ObjectModel@18.10.1",
+          "Name": "Microsoft.TestPlatform.ObjectModel",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.TestPlatform.ObjectModel@18.10.1",
+            "UID": "f5d6aa864d7b9262"
+          },
+          "Version": "18.10.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 425,
+              "EndLine": 429
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.TestPlatform.TestHost@18.10.1",
+          "Name": "Microsoft.TestPlatform.TestHost",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.TestPlatform.TestHost@18.10.1",
+            "UID": "48eb119e9f8ecf31"
+          },
+          "Version": "18.10.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.TestPlatform.ObjectModel@18.10.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 430,
+              "EndLine": 437
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "SQLitePCLRaw.bundle_e_sqlite3@2.1.12",
+          "Name": "SQLitePCLRaw.bundle_e_sqlite3",
+          "Identifier": {
+            "PURL": "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.12",
+            "UID": "4c0d57c3828787b5"
+          },
+          "Version": "2.1.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "SQLitePCLRaw.lib.e_sqlite3@2.1.12",
+            "SQLitePCLRaw.provider.e_sqlite3@2.1.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 438,
+              "EndLine": 446
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "SQLitePCLRaw.core@2.1.12",
+          "Name": "SQLitePCLRaw.core",
+          "Identifier": {
+            "PURL": "pkg:nuget/SQLitePCLRaw.core@2.1.12",
+            "UID": "b3e8d9155e0ef5a3"
+          },
+          "Version": "2.1.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 447,
+              "EndLine": 451
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "SQLitePCLRaw.lib.e_sqlite3@2.1.12",
+          "Name": "SQLitePCLRaw.lib.e_sqlite3",
+          "Identifier": {
+            "PURL": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.12",
+            "UID": "12d396a80fc75790"
+          },
+          "Version": "2.1.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 452,
+              "EndLine": 456
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "SQLitePCLRaw.provider.e_sqlite3@2.1.12",
+          "Name": "SQLitePCLRaw.provider.e_sqlite3",
+          "Identifier": {
+            "PURL": "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.12",
+            "UID": "b1b78d2d1b91ff56"
+          },
+          "Version": "2.1.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "SQLitePCLRaw.core@2.1.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 457,
+              "EndLine": 464
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.Diagnostics.EventLog@10.0.12",
+          "Name": "System.Diagnostics.EventLog",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.Diagnostics.EventLog@10.0.12",
+            "UID": "4954a43df1fb0338"
+          },
+          "Version": "10.0.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 465,
+              "EndLine": 469
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.abstractions@2.0.3",
+          "Name": "xunit.abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.abstractions@2.0.3",
+            "UID": "88d16ad16bbea7a8"
+          },
+          "Version": "2.0.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 470,
+              "EndLine": 474
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.analyzers@1.18.0",
+          "Name": "xunit.analyzers",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.analyzers@1.18.0",
+            "UID": "712175f2199c0ea1"
+          },
+          "Version": "1.18.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 475,
+              "EndLine": 479
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.assert@2.9.3",
+          "Name": "xunit.assert",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.assert@2.9.3",
+            "UID": "aa66483e590c59ee"
+          },
+          "Version": "2.9.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 480,
+              "EndLine": 484
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.core@2.9.3",
+          "Name": "xunit.core",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.core@2.9.3",
+            "UID": "69e6066691251682"
+          },
+          "Version": "2.9.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "xunit.extensibility.core@2.9.3",
+            "xunit.extensibility.execution@2.9.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 485,
+              "EndLine": 493
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.extensibility.core@2.9.3",
+          "Name": "xunit.extensibility.core",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.extensibility.core@2.9.3",
+            "UID": "3ef56ba95b5a51af"
+          },
+          "Version": "2.9.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "xunit.abstractions@2.0.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 494,
+              "EndLine": 501
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.extensibility.execution@2.9.3",
+          "Name": "xunit.extensibility.execution",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.extensibility.execution@2.9.3",
+            "UID": "627b8aa92a18960d"
+          },
+          "Version": "2.9.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "xunit.extensibility.core@2.9.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 502,
+              "EndLine": 509
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        }
+      ]
+    },
+    {
+      "Target": "web/package-lock.json",
+      "Class": "lang-pkgs",
+      "Type": "npm",
+      "Packages": [
+        {
+          "ID": "@testing-library/react@16.3.3",
+          "Name": "@testing-library/react",
+          "Identifier": {
+            "PURL": "pkg:npm/%40testing-library/react@16.3.3",
+            "UID": "857159dd7437ea34"
+          },
+          "Version": "16.3.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "@babel/runtime@7.29.7",
+            "@testing-library/dom@10.4.2",
+            "react-dom@19.3.0",
+            "react@19.3.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 619,
+              "EndLine": 646
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@testing-library/user-event@14.6.7",
+          "Name": "@testing-library/user-event",
+          "Identifier": {
+            "PURL": "pkg:npm/%40testing-library/user-event@14.6.7",
+            "UID": "44b14d9bfd634287"
+          },
+          "Version": "14.6.7",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "@testing-library/dom@10.4.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 647,
+              "EndLine": 660
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "jsdom@30.1.2",
+          "Name": "jsdom",
+          "Identifier": {
+            "PURL": "pkg:npm/jsdom@30.1.2",
+            "UID": "351959caaaad4d66"
+          },
+          "Version": "30.1.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "@asamuzakjp/css-color@7.1.3",
+            "@asamuzakjp/dom-selector@9.2.4",
+            "@bramus/specificity@2.4.2",
+            "@csstools/css-syntax-patches-for-csstree@1.1.15",
+            "@exodus/bytes@1.16.0",
+            "css-tree@3.2.1",
+            "data-urls@8.0.0",
+            "decimal.js@10.6.0",
+            "html-encoding-sniffer@7.0.0",
+            "is-potential-custom-element-name@1.0.1",
+            "lru-cache@11.5.3",
+            "parse5@8.0.1",
+            "saxes@6.0.0",
+            "tough-cookie@6.0.2",
+            "undici@8.14.1",
+            "w3c-xmlserializer@6.0.0",
+            "webidl-conversions@8.0.1",
+            "whatwg-mimetype@5.0.0",
+            "whatwg-url@17.2.0",
+            "xml-name-validator@5.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 963,
+              "EndLine": 1002
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "react@19.3.0",
+          "Name": "react",
+          "Identifier": {
+            "PURL": "pkg:npm/react@19.3.0",
+            "UID": "20f47821e4429c47"
+          },
+          "Version": "19.3.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "Locations": [
+            {
+              "StartLine": 1453,
+              "EndLine": 1461
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "react-dom@19.3.0",
+          "Name": "react-dom",
+          "Identifier": {
+            "PURL": "pkg:npm/react-dom@19.3.0",
+            "UID": "18dcfd405a72c296"
+          },
+          "Version": "19.3.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "react@19.3.0",
+            "scheduler@0.28.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1462,
+              "EndLine": 1473
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "vite@8.4.1",
+          "Name": "vite",
+          "Identifier": {
+            "PURL": "pkg:npm/vite@8.4.1",
+            "UID": "46f1539748db61b"
+          },
+          "Version": "8.4.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "fsevents@2.3.3",
+            "lightningcss@1.33.0",
+            "napi-windows-process-start-time@0.1.0",
+            "picomatch@4.0.7",
+            "postcss@8.5.34",
+            "rolldown@1.3.4",
+            "tinyglobby@0.2.17"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1656,
+              "EndLine": 1734
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "vitest@5.0.3",
+          "Name": "vitest",
+          "Identifier": {
+            "PURL": "pkg:npm/vitest@5.0.3",
+            "UID": "f627b2484d1a97fd"
+          },
+          "Version": "5.0.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "@types/chai@5.2.3",
+            "@vitest/mocker@5.0.3",
+            "chai@6.3.0",
+            "es-module-lexer@2.3.2",
+            "expect-type@1.4.0",
+            "jsdom@30.1.2",
+            "magic-string@1.4.3",
+            "obug@2.2.1",
+            "picomatch@4.0.7",
+            "std-env@4.3.0",
+            "tinybench@6.2.0",
+            "tinyexec@1.3.1",
+            "tinyglobby@0.2.17",
+            "vite@8.4.1",
+            "why-is-node-running@3.2.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1735,
+              "EndLine": 1817
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@asamuzakjp/css-color@7.1.3",
+          "Name": "@asamuzakjp/css-color",
+          "Identifier": {
+            "PURL": "pkg:npm/%40asamuzakjp/css-color@7.1.3",
+            "UID": "c1e3405505b3a619"
+          },
+          "Version": "7.1.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@csstools/css-calc@3.4.3",
+            "@csstools/css-color-parser@4.2.6",
+            "@csstools/css-parser-algorithms@4.0.2",
+            "@csstools/css-tokenizer@4.0.2",
+            "lru-cache@11.5.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 22,
+              "EndLine": 38
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@asamuzakjp/dom-selector@9.2.4",
+          "Name": "@asamuzakjp/dom-selector",
+          "Identifier": {
+            "PURL": "pkg:npm/%40asamuzakjp/dom-selector@9.2.4",
+            "UID": "2820bcab373db3ff"
+          },
+          "Version": "9.2.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "bidi-js@1.1.0",
+            "css-tree@3.2.1",
+            "is-potential-custom-element-name@1.0.1",
+            "lru-cache@11.5.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 39,
+              "EndLine": 54
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@babel/code-frame@7.29.7",
+          "Name": "@babel/code-frame",
+          "Identifier": {
+            "PURL": "pkg:npm/%40babel/code-frame@7.29.7",
+            "UID": "336346b9387c2f8d"
+          },
+          "Version": "7.29.7",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@babel/helper-validator-identifier@7.29.7",
+            "js-tokens@4.0.0",
+            "picocolors@1.1.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 55,
+              "EndLine": 70
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@babel/helper-validator-identifier@7.29.7",
+          "Name": "@babel/helper-validator-identifier",
+          "Identifier": {
+            "PURL": "pkg:npm/%40babel/helper-validator-identifier@7.29.7",
+            "UID": "b5c08e5414a43517"
+          },
+          "Version": "7.29.7",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 71,
+              "EndLine": 81
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@babel/runtime@7.29.7",
+          "Name": "@babel/runtime",
+          "Identifier": {
+            "PURL": "pkg:npm/%40babel/runtime@7.29.7",
+            "UID": "6ca46797155cb913"
+          },
+          "Version": "7.29.7",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 82,
+              "EndLine": 91
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@bramus/specificity@2.4.2",
+          "Name": "@bramus/specificity",
+          "Identifier": {
+            "PURL": "pkg:npm/%40bramus/specificity@2.4.2",
+            "UID": "b9c67e98ad6bc686"
+          },
+          "Version": "2.4.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "css-tree@3.2.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 92,
+              "EndLine": 104
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@csstools/color-helpers@6.1.2",
+          "Name": "@csstools/color-helpers",
+          "Identifier": {
+            "PURL": "pkg:npm/%40csstools/color-helpers@6.1.2",
+            "UID": "ab981041f265999"
+          },
+          "Version": "6.1.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT-0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 105,
+              "EndLine": 124
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@csstools/css-calc@3.4.3",
+          "Name": "@csstools/css-calc",
+          "Identifier": {
+            "PURL": "pkg:npm/%40csstools/css-calc@3.4.3",
+            "UID": "35a3958857c36043"
+          },
+          "Version": "3.4.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@csstools/css-parser-algorithms@4.0.2",
+            "@csstools/css-tokenizer@4.0.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 125,
+              "EndLine": 148
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@csstools/css-color-parser@4.2.6",
+          "Name": "@csstools/css-color-parser",
+          "Identifier": {
+            "PURL": "pkg:npm/%40csstools/css-color-parser@4.2.6",
+            "UID": "4c8f077a4c3e255b"
+          },
+          "Version": "4.2.6",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@csstools/color-helpers@6.1.2",
+            "@csstools/css-calc@3.4.3",
+            "@csstools/css-parser-algorithms@4.0.2",
+            "@csstools/css-tokenizer@4.0.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 149,
+              "EndLine": 176
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@csstools/css-parser-algorithms@4.0.2",
+          "Name": "@csstools/css-parser-algorithms",
+          "Identifier": {
+            "PURL": "pkg:npm/%40csstools/css-parser-algorithms@4.0.2",
+            "UID": "d010c90e25a86295"
+          },
+          "Version": "4.0.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@csstools/css-tokenizer@4.0.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 177,
+              "EndLine": 199
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@csstools/css-syntax-patches-for-csstree@1.1.15",
+          "Name": "@csstools/css-syntax-patches-for-csstree",
+          "Identifier": {
+            "PURL": "pkg:npm/%40csstools/css-syntax-patches-for-csstree@1.1.15",
+            "UID": "e6a532feed6fdb82"
+          },
+          "Version": "1.1.15",
+          "Dev": true,
+          "Licenses": [
+            "MIT-0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "css-tree@3.2.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 200,
+              "EndLine": 224
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@csstools/css-tokenizer@4.0.2",
+          "Name": "@csstools/css-tokenizer",
+          "Identifier": {
+            "PURL": "pkg:npm/%40csstools/css-tokenizer@4.0.2",
+            "UID": "ec3285ef0d01479"
+          },
+          "Version": "4.0.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 225,
+              "EndLine": 244
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@exodus/bytes@1.16.0",
+          "Name": "@exodus/bytes",
+          "Identifier": {
+            "PURL": "pkg:npm/%40exodus/bytes@1.16.0",
+            "UID": "ac055c86da610377"
+          },
+          "Version": "1.16.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 245,
+              "EndLine": 262
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@jridgewell/resolve-uri@3.1.2",
+          "Name": "@jridgewell/resolve-uri",
+          "Identifier": {
+            "PURL": "pkg:npm/%40jridgewell/resolve-uri@3.1.2",
+            "UID": "1ab3bfcbf8aec084"
+          },
+          "Version": "3.1.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 263,
+              "EndLine": 272
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@jridgewell/sourcemap-codec@1.6.0",
+          "Name": "@jridgewell/sourcemap-codec",
+          "Identifier": {
+            "PURL": "pkg:npm/%40jridgewell/sourcemap-codec@1.6.0",
+            "UID": "eb0bcccc9cd0310a"
+          },
+          "Version": "1.6.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 273,
+              "EndLine": 279
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@jridgewell/trace-mapping@0.3.31",
+          "Name": "@jridgewell/trace-mapping",
+          "Identifier": {
+            "PURL": "pkg:npm/%40jridgewell/trace-mapping@0.3.31",
+            "UID": "59382d03f6baf343"
+          },
+          "Version": "0.3.31",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@jridgewell/resolve-uri@3.1.2",
+            "@jridgewell/sourcemap-codec@1.6.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 280,
+              "EndLine": 290
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@oxc-project/types@0.160.0",
+          "Name": "@oxc-project/types",
+          "Identifier": {
+            "PURL": "pkg:npm/%40oxc-project/types@0.160.0",
+            "UID": "97367258d32699b8"
+          },
+          "Version": "0.160.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 291,
+              "EndLine": 300
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-android-arm-eabi@1.3.4",
+          "Name": "@rolldown/binding-android-arm-eabi",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-android-arm-eabi@1.3.4",
+            "UID": "c1a557b37569a023"
+          },
+          "Version": "1.3.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 301,
+              "EndLine": 317
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-android-arm64@1.3.4",
+          "Name": "@rolldown/binding-android-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-android-arm64@1.3.4",
+            "UID": "1473d382d2d11d9c"
+          },
+          "Version": "1.3.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 318,
+              "EndLine": 334
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-darwin-arm64@1.3.4",
+          "Name": "@rolldown/binding-darwin-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-darwin-arm64@1.3.4",
+            "UID": "86fe2c0488155d11"
+          },
+          "Version": "1.3.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 335,
+              "EndLine": 351
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-darwin-x64@1.3.4",
+          "Name": "@rolldown/binding-darwin-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-darwin-x64@1.3.4",
+            "UID": "a2e8f4c2825141d1"
+          },
+          "Version": "1.3.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 352,
+              "EndLine": 368
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-freebsd-x64@1.3.4",
+          "Name": "@rolldown/binding-freebsd-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-freebsd-x64@1.3.4",
+            "UID": "6ca382b44ab61cf1"
+          },
+          "Version": "1.3.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 369,
+              "EndLine": 385
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-linux-arm-gnueabihf@1.3.4",
+          "Name": "@rolldown/binding-linux-arm-gnueabihf",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-linux-arm-gnueabihf@1.3.4",
+            "UID": "5b82e17f95605ac8"
+          },
+          "Version": "1.3.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 386,
+              "EndLine": 402
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-linux-arm64-gnu@1.3.4",
+          "Name": "@rolldown/binding-linux-arm64-gnu",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-linux-arm64-gnu@1.3.4",
+            "UID": "78d318c8a8a01204"
+          },
+          "Version": "1.3.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 403,
+              "EndLine": 422
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-linux-arm64-musl@1.3.4",
+          "Name": "@rolldown/binding-linux-arm64-musl",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-linux-arm64-musl@1.3.4",
+            "UID": "779c84b67a6ecfd6"
+          },
+          "Version": "1.3.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 423,
+              "EndLine": 442
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-linux-ppc64-gnu@1.3.4",
+          "Name": "@rolldown/binding-linux-ppc64-gnu",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-linux-ppc64-gnu@1.3.4",
+            "UID": "114a49205cd50b51"
+          },
+          "Version": "1.3.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 443,
+              "EndLine": 462
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-linux-s390x-gnu@1.3.4",
+          "Name": "@rolldown/binding-linux-s390x-gnu",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-linux-s390x-gnu@1.3.4",
+            "UID": "a6b8f5059150e636"
+          },
+          "Version": "1.3.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 463,
+              "EndLine": 482
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-linux-x64-gnu@1.3.4",
+          "Name": "@rolldown/binding-linux-x64-gnu",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-linux-x64-gnu@1.3.4",
+            "UID": "4f43bf096264c154"
+          },
+          "Version": "1.3.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 483,
+              "EndLine": 502
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-linux-x64-musl@1.3.4",
+          "Name": "@rolldown/binding-linux-x64-musl",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-linux-x64-musl@1.3.4",
+            "UID": "8de9d519f10088e1"
+          },
+          "Version": "1.3.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 503,
+              "EndLine": 522
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-openharmony-arm64@1.3.4",
+          "Name": "@rolldown/binding-openharmony-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-openharmony-arm64@1.3.4",
+            "UID": "192ce7286834371a"
+          },
+          "Version": "1.3.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 523,
+              "EndLine": 539
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-wasm32-wasi@1.3.4",
+          "Name": "@rolldown/binding-wasm32-wasi",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-wasm32-wasi@1.3.4",
+            "UID": "4e539bcd4c9aafa4"
+          },
+          "Version": "1.3.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@oxc-project/types@0.160.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 540,
+              "EndLine": 556
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-win32-arm64-msvc@1.3.4",
+          "Name": "@rolldown/binding-win32-arm64-msvc",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-win32-arm64-msvc@1.3.4",
+            "UID": "91d6c341947fcf50"
+          },
+          "Version": "1.3.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 557,
+              "EndLine": 573
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/binding-win32-x64-msvc@1.3.4",
+          "Name": "@rolldown/binding-win32-x64-msvc",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/binding-win32-x64-msvc@1.3.4",
+            "UID": "14e6345c06b5579d"
+          },
+          "Version": "1.3.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 574,
+              "EndLine": 590
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@rolldown/pluginutils@1.1.1",
+          "Name": "@rolldown/pluginutils",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rolldown/pluginutils@1.1.1",
+            "UID": "f5addc07d03def32"
+          },
+          "Version": "1.1.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 591,
+              "EndLine": 597
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@testing-library/dom@10.4.2",
+          "Name": "@testing-library/dom",
+          "Identifier": {
+            "PURL": "pkg:npm/%40testing-library/dom@10.4.2",
+            "UID": "9c6b2fe3f0697306"
+          },
+          "Version": "10.4.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@babel/code-frame@7.29.7",
+            "@babel/runtime@7.29.7",
+            "@types/aria-query@5.0.4",
+            "aria-query@5.3.0",
+            "dom-accessibility-api@0.5.16",
+            "lz-string@1.5.0",
+            "picocolors@1.1.1",
+            "pretty-format@27.5.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 598,
+              "EndLine": 618
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@types/aria-query@5.0.4",
+          "Name": "@types/aria-query",
+          "Identifier": {
+            "PURL": "pkg:npm/%40types/aria-query@5.0.4",
+            "UID": "da550799c67304cb"
+          },
+          "Version": "5.0.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 661,
+              "EndLine": 668
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@types/chai@5.2.3",
+          "Name": "@types/chai",
+          "Identifier": {
+            "PURL": "pkg:npm/%40types/chai@5.2.3",
+            "UID": "cd830011fea6cdc8"
+          },
+          "Version": "5.2.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/deep-eql@4.0.2",
+            "assertion-error@2.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 669,
+              "EndLine": 679
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@types/deep-eql@4.0.2",
+          "Name": "@types/deep-eql",
+          "Identifier": {
+            "PURL": "pkg:npm/%40types/deep-eql@4.0.2",
+            "UID": "75bbabfb49fd90f1"
+          },
+          "Version": "4.0.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 680,
+              "EndLine": 686
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@types/estree@1.0.9",
+          "Name": "@types/estree",
+          "Identifier": {
+            "PURL": "pkg:npm/%40types/estree@1.0.9",
+            "UID": "ad0d4d2a12635fa"
+          },
+          "Version": "1.0.9",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 687,
+              "EndLine": 693
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@vitest/mocker@5.0.3",
+          "Name": "@vitest/mocker",
+          "Identifier": {
+            "PURL": "pkg:npm/%40vitest/mocker@5.0.3",
+            "UID": "80b6fabfb9fe86f0"
+          },
+          "Version": "5.0.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@jridgewell/trace-mapping@0.3.31",
+            "@vitest/spy@5.0.3",
+            "estree-walker@3.0.3",
+            "magic-string@1.4.3",
+            "vite@8.4.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 694,
+              "EndLine": 721
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@vitest/spy@5.0.3",
+          "Name": "@vitest/spy",
+          "Identifier": {
+            "PURL": "pkg:npm/%40vitest/spy@5.0.3",
+            "UID": "2a667ee1ae65e48"
+          },
+          "Version": "5.0.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 722,
+              "EndLine": 731
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "ansi-regex@5.0.1",
+          "Name": "ansi-regex",
+          "Identifier": {
+            "PURL": "pkg:npm/ansi-regex@5.0.1",
+            "UID": "ba93243f19aba956"
+          },
+          "Version": "5.0.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 732,
+              "EndLine": 742
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "ansi-styles@5.2.0",
+          "Name": "ansi-styles",
+          "Identifier": {
+            "PURL": "pkg:npm/ansi-styles@5.2.0",
+            "UID": "f8c9bd6c1caffba8"
+          },
+          "Version": "5.2.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 743,
+              "EndLine": 756
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "aria-query@5.3.0",
+          "Name": "aria-query",
+          "Identifier": {
+            "PURL": "pkg:npm/aria-query@5.3.0",
+            "UID": "6f8ccbab49a221af"
+          },
+          "Version": "5.3.0",
+          "Dev": true,
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "dequal@2.0.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 757,
+              "EndLine": 767
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "assertion-error@2.0.1",
+          "Name": "assertion-error",
+          "Identifier": {
+            "PURL": "pkg:npm/assertion-error@2.0.1",
+            "UID": "4b9ae83034766c05"
+          },
+          "Version": "2.0.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 768,
+              "EndLine": 777
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "bidi-js@1.1.0",
+          "Name": "bidi-js",
+          "Identifier": {
+            "PURL": "pkg:npm/bidi-js@1.1.0",
+            "UID": "21c9eb8f5396e742"
+          },
+          "Version": "1.1.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "require-from-string@2.0.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 778,
+              "EndLine": 787
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "chai@6.3.0",
+          "Name": "chai",
+          "Identifier": {
+            "PURL": "pkg:npm/chai@6.3.0",
+            "UID": "6c7ebf5a6de191fb"
+          },
+          "Version": "6.3.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 788,
+              "EndLine": 797
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "css-tree@3.2.1",
+          "Name": "css-tree",
+          "Identifier": {
+            "PURL": "pkg:npm/css-tree@3.2.1",
+            "UID": "9131f2cf83579045"
+          },
+          "Version": "3.2.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "mdn-data@2.27.1",
+            "source-map-js@1.3.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 798,
+              "EndLine": 811
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "data-urls@8.0.0",
+          "Name": "data-urls",
+          "Identifier": {
+            "PURL": "pkg:npm/data-urls@8.0.0",
+            "UID": "49f053846129bc4f"
+          },
+          "Version": "8.0.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "whatwg-mimetype@5.0.0",
+            "whatwg-url@17.2.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 812,
+              "EndLine": 825
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "decimal.js@10.6.0",
+          "Name": "decimal.js",
+          "Identifier": {
+            "PURL": "pkg:npm/decimal.js@10.6.0",
+            "UID": "ca4acd9220fea2d8"
+          },
+          "Version": "10.6.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 826,
+              "EndLine": 832
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "dequal@2.0.3",
+          "Name": "dequal",
+          "Identifier": {
+            "PURL": "pkg:npm/dequal@2.0.3",
+            "UID": "4fb4b728eb326915"
+          },
+          "Version": "2.0.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 833,
+              "EndLine": 843
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "detect-libc@2.1.2",
+          "Name": "detect-libc",
+          "Identifier": {
+            "PURL": "pkg:npm/detect-libc@2.1.2",
+            "UID": "46f4d4d8ea6a57ce"
+          },
+          "Version": "2.1.2",
+          "Dev": true,
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 844,
+              "EndLine": 853
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "dom-accessibility-api@0.5.16",
+          "Name": "dom-accessibility-api",
+          "Identifier": {
+            "PURL": "pkg:npm/dom-accessibility-api@0.5.16",
+            "UID": "e5fc6a567aa2a080"
+          },
+          "Version": "0.5.16",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 854,
+              "EndLine": 861
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "entities@8.1.0",
+          "Name": "entities",
+          "Identifier": {
+            "PURL": "pkg:npm/entities@8.1.0",
+            "UID": "45daa20723a46cab"
+          },
+          "Version": "8.1.0",
+          "Dev": true,
+          "Licenses": [
+            "BSD-2-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 862,
+              "EndLine": 874
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "es-module-lexer@2.3.2",
+          "Name": "es-module-lexer",
+          "Identifier": {
+            "PURL": "pkg:npm/es-module-lexer@2.3.2",
+            "UID": "c9d2f95334c45cb"
+          },
+          "Version": "2.3.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 875,
+              "EndLine": 881
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "estree-walker@3.0.3",
+          "Name": "estree-walker",
+          "Identifier": {
+            "PURL": "pkg:npm/estree-walker@3.0.3",
+            "UID": "ef04a4b58c962ad"
+          },
+          "Version": "3.0.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/estree@1.0.9"
+          ],
+          "Locations": [
+            {
+              "StartLine": 882,
+              "EndLine": 891
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "expect-type@1.4.0",
+          "Name": "expect-type",
+          "Identifier": {
+            "PURL": "pkg:npm/expect-type@1.4.0",
+            "UID": "1fc17278ecbeddc1"
+          },
+          "Version": "1.4.0",
+          "Dev": true,
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 892,
+              "EndLine": 901
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "fdir@6.5.0",
+          "Name": "fdir",
+          "Identifier": {
+            "PURL": "pkg:npm/fdir@6.5.0",
+            "UID": "416e6d9e7a52beae"
+          },
+          "Version": "6.5.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "picomatch@4.0.7"
+          ],
+          "Locations": [
+            {
+              "StartLine": 902,
+              "EndLine": 919
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "fsevents@2.3.3",
+          "Name": "fsevents",
+          "Identifier": {
+            "PURL": "pkg:npm/fsevents@2.3.3",
+            "UID": "9c42a8e54bb9c6d5"
+          },
+          "Version": "2.3.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 920,
+              "EndLine": 934
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "html-encoding-sniffer@7.0.0",
+          "Name": "html-encoding-sniffer",
+          "Identifier": {
+            "PURL": "pkg:npm/html-encoding-sniffer@7.0.0",
+            "UID": "afd73c9a9a34d09f"
+          },
+          "Version": "7.0.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@exodus/bytes@1.16.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 935,
+              "EndLine": 947
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "is-potential-custom-element-name@1.0.1",
+          "Name": "is-potential-custom-element-name",
+          "Identifier": {
+            "PURL": "pkg:npm/is-potential-custom-element-name@1.0.1",
+            "UID": "d2bdd049cf0b354a"
+          },
+          "Version": "1.0.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 948,
+              "EndLine": 954
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "js-tokens@4.0.0",
+          "Name": "js-tokens",
+          "Identifier": {
+            "PURL": "pkg:npm/js-tokens@4.0.0",
+            "UID": "74d19ec4606fe3bf"
+          },
+          "Version": "4.0.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 955,
+              "EndLine": 962
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss@1.33.0",
+          "Name": "lightningcss",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss@1.33.0",
+            "UID": "5c093cc275bd4f50"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "detect-libc@2.1.2",
+            "lightningcss-android-arm64@1.33.0",
+            "lightningcss-darwin-arm64@1.33.0",
+            "lightningcss-darwin-x64@1.33.0",
+            "lightningcss-freebsd-x64@1.33.0",
+            "lightningcss-linux-arm-gnueabihf@1.33.0",
+            "lightningcss-linux-arm64-gnu@1.33.0",
+            "lightningcss-linux-arm64-musl@1.33.0",
+            "lightningcss-linux-x64-gnu@1.33.0",
+            "lightningcss-linux-x64-musl@1.33.0",
+            "lightningcss-win32-arm64-msvc@1.33.0",
+            "lightningcss-win32-x64-msvc@1.33.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1003,
+              "EndLine": 1032
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-android-arm64@1.33.0",
+          "Name": "lightningcss-android-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-android-arm64@1.33.0",
+            "UID": "84f3f4cc29c6de25"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1033,
+              "EndLine": 1053
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-darwin-arm64@1.33.0",
+          "Name": "lightningcss-darwin-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-darwin-arm64@1.33.0",
+            "UID": "642886b16417bfa5"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1054,
+              "EndLine": 1074
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-darwin-x64@1.33.0",
+          "Name": "lightningcss-darwin-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-darwin-x64@1.33.0",
+            "UID": "dfe70aa663ee1369"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1075,
+              "EndLine": 1095
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-freebsd-x64@1.33.0",
+          "Name": "lightningcss-freebsd-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-freebsd-x64@1.33.0",
+            "UID": "cc77880f8e57a07"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1096,
+              "EndLine": 1116
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-linux-arm-gnueabihf@1.33.0",
+          "Name": "lightningcss-linux-arm-gnueabihf",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-linux-arm-gnueabihf@1.33.0",
+            "UID": "9b4ccac3fdd39d12"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1117,
+              "EndLine": 1137
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-linux-arm64-gnu@1.33.0",
+          "Name": "lightningcss-linux-arm64-gnu",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-linux-arm64-gnu@1.33.0",
+            "UID": "58f42fe152b83a1"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1138,
+              "EndLine": 1161
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-linux-arm64-musl@1.33.0",
+          "Name": "lightningcss-linux-arm64-musl",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-linux-arm64-musl@1.33.0",
+            "UID": "372dd62f980faebf"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1162,
+              "EndLine": 1185
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-linux-x64-gnu@1.33.0",
+          "Name": "lightningcss-linux-x64-gnu",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-linux-x64-gnu@1.33.0",
+            "UID": "f91cc3606f2ee42e"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1186,
+              "EndLine": 1209
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-linux-x64-musl@1.33.0",
+          "Name": "lightningcss-linux-x64-musl",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-linux-x64-musl@1.33.0",
+            "UID": "84403dac976ec426"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1210,
+              "EndLine": 1233
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-win32-arm64-msvc@1.33.0",
+          "Name": "lightningcss-win32-arm64-msvc",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-win32-arm64-msvc@1.33.0",
+            "UID": "abeb772dfb820a73"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1234,
+              "EndLine": 1254
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lightningcss-win32-x64-msvc@1.33.0",
+          "Name": "lightningcss-win32-x64-msvc",
+          "Identifier": {
+            "PURL": "pkg:npm/lightningcss-win32-x64-msvc@1.33.0",
+            "UID": "fa6d61a91b06d11f"
+          },
+          "Version": "1.33.0",
+          "Dev": true,
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1255,
+              "EndLine": 1275
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lru-cache@11.5.3",
+          "Name": "lru-cache",
+          "Identifier": {
+            "PURL": "pkg:npm/lru-cache@11.5.3",
+            "UID": "84880e24b1b68cc6"
+          },
+          "Version": "11.5.3",
+          "Dev": true,
+          "Licenses": [
+            "BlueOak-1.0.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1276,
+              "EndLine": 1285
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lz-string@1.5.0",
+          "Name": "lz-string",
+          "Identifier": {
+            "PURL": "pkg:npm/lz-string@1.5.0",
+            "UID": "487e0b0bcd0a7657"
+          },
+          "Version": "1.5.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1286,
+              "EndLine": 1296
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "magic-string@1.4.3",
+          "Name": "magic-string",
+          "Identifier": {
+            "PURL": "pkg:npm/magic-string@1.4.3",
+            "UID": "e6232cdd7bc961d5"
+          },
+          "Version": "1.4.3",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@jridgewell/sourcemap-codec@1.6.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1297,
+              "EndLine": 1306
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "mdn-data@2.27.1",
+          "Name": "mdn-data",
+          "Identifier": {
+            "PURL": "pkg:npm/mdn-data@2.27.1",
+            "UID": "79f839cab88ad475"
+          },
+          "Version": "2.27.1",
+          "Dev": true,
+          "Licenses": [
+            "CC0-1.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1307,
+              "EndLine": 1313
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "nanoid@3.3.20",
+          "Name": "nanoid",
+          "Identifier": {
+            "PURL": "pkg:npm/nanoid@3.3.20",
+            "UID": "7492a8abe05bf8ff"
+          },
+          "Version": "3.3.20",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1314,
+              "EndLine": 1332
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "napi-windows-process-start-time@0.1.0",
+          "Name": "napi-windows-process-start-time",
+          "Identifier": {
+            "PURL": "pkg:npm/napi-windows-process-start-time@0.1.0",
+            "UID": "c2058400675a8cb4"
+          },
+          "Version": "0.1.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1333,
+              "EndLine": 1350
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "obug@2.2.1",
+          "Name": "obug",
+          "Identifier": {
+            "PURL": "pkg:npm/obug@2.2.1",
+            "UID": "9876b2abdfce30c2"
+          },
+          "Version": "2.2.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1351,
+              "EndLine": 1364
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "parse5@8.0.1",
+          "Name": "parse5",
+          "Identifier": {
+            "PURL": "pkg:npm/parse5@8.0.1",
+            "UID": "54cd44816769dd75"
+          },
+          "Version": "8.0.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "entities@8.1.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1365,
+              "EndLine": 1377
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "picocolors@1.1.1",
+          "Name": "picocolors",
+          "Identifier": {
+            "PURL": "pkg:npm/picocolors@1.1.1",
+            "UID": "81a9ec310bc86f77"
+          },
+          "Version": "1.1.1",
+          "Dev": true,
+          "Licenses": [
+            "ISC"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1378,
+              "EndLine": 1384
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "picomatch@4.0.7",
+          "Name": "picomatch",
+          "Identifier": {
+            "PURL": "pkg:npm/picomatch@4.0.7",
+            "UID": "71dea631b64b657e"
+          },
+          "Version": "4.0.7",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1385,
+              "EndLine": 1397
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "postcss@8.5.34",
+          "Name": "postcss",
+          "Identifier": {
+            "PURL": "pkg:npm/postcss@8.5.34",
+            "UID": "e53bd2202b9ef627"
+          },
+          "Version": "8.5.34",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "nanoid@3.3.20",
+            "picocolors@1.1.1",
+            "source-map-js@1.3.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1398,
+              "EndLine": 1426
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "pretty-format@27.5.1",
+          "Name": "pretty-format",
+          "Identifier": {
+            "PURL": "pkg:npm/pretty-format@27.5.1",
+            "UID": "ffc2e369f400583d"
+          },
+          "Version": "27.5.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "ansi-regex@5.0.1",
+            "ansi-styles@5.2.0",
+            "react-is@17.0.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1427,
+              "EndLine": 1442
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "punycode@2.3.1",
+          "Name": "punycode",
+          "Identifier": {
+            "PURL": "pkg:npm/punycode@2.3.1",
+            "UID": "ad61ced8161c99d0"
+          },
+          "Version": "2.3.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1443,
+              "EndLine": 1452
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "react-is@17.0.2",
+          "Name": "react-is",
+          "Identifier": {
+            "PURL": "pkg:npm/react-is@17.0.2",
+            "UID": "6bc807c3bdae7de7"
+          },
+          "Version": "17.0.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1474,
+              "EndLine": 1481
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "require-from-string@2.0.2",
+          "Name": "require-from-string",
+          "Identifier": {
+            "PURL": "pkg:npm/require-from-string@2.0.2",
+            "UID": "a1b09a40a732a483"
+          },
+          "Version": "2.0.2",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1482,
+              "EndLine": 1491
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "rolldown@1.3.4",
+          "Name": "rolldown",
+          "Identifier": {
+            "PURL": "pkg:npm/rolldown@1.3.4",
+            "UID": "1f5c4e30971068f4"
+          },
+          "Version": "1.3.4",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@oxc-project/types@0.160.0",
+            "@rolldown/binding-android-arm-eabi@1.3.4",
+            "@rolldown/binding-android-arm64@1.3.4",
+            "@rolldown/binding-darwin-arm64@1.3.4",
+            "@rolldown/binding-darwin-x64@1.3.4",
+            "@rolldown/binding-freebsd-x64@1.3.4",
+            "@rolldown/binding-linux-arm-gnueabihf@1.3.4",
+            "@rolldown/binding-linux-arm64-gnu@1.3.4",
+            "@rolldown/binding-linux-arm64-musl@1.3.4",
+            "@rolldown/binding-linux-ppc64-gnu@1.3.4",
+            "@rolldown/binding-linux-s390x-gnu@1.3.4",
+            "@rolldown/binding-linux-x64-gnu@1.3.4",
+            "@rolldown/binding-linux-x64-musl@1.3.4",
+            "@rolldown/binding-openharmony-arm64@1.3.4",
+            "@rolldown/binding-wasm32-wasi@1.3.4",
+            "@rolldown/binding-win32-arm64-msvc@1.3.4",
+            "@rolldown/binding-win32-x64-msvc@1.3.4",
+            "@rolldown/pluginutils@1.1.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1492,
+              "EndLine": 1526
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "saxes@6.0.0",
+          "Name": "saxes",
+          "Identifier": {
+            "PURL": "pkg:npm/saxes@6.0.0",
+            "UID": "fe5b29a7112137c7"
+          },
+          "Version": "6.0.0",
+          "Dev": true,
+          "Licenses": [
+            "ISC"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "xmlchars@2.2.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1527,
+              "EndLine": 1539
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "scheduler@0.28.0",
+          "Name": "scheduler",
+          "Identifier": {
+            "PURL": "pkg:npm/scheduler@0.28.0",
+            "UID": "288616db2c4cc226"
+          },
+          "Version": "0.28.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1540,
+              "EndLine": 1545
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "source-map-js@1.3.0",
+          "Name": "source-map-js",
+          "Identifier": {
+            "PURL": "pkg:npm/source-map-js@1.3.0",
+            "UID": "b806240c24b4eab4"
+          },
+          "Version": "1.3.0",
+          "Dev": true,
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1546,
+              "EndLine": 1555
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "std-env@4.3.0",
+          "Name": "std-env",
+          "Identifier": {
+            "PURL": "pkg:npm/std-env@4.3.0",
+            "UID": "43188aaf0a4a325"
+          },
+          "Version": "4.3.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1556,
+              "EndLine": 1562
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "tinybench@6.2.0",
+          "Name": "tinybench",
+          "Identifier": {
+            "PURL": "pkg:npm/tinybench@6.2.0",
+            "UID": "eaaa60697ec98d8b"
+          },
+          "Version": "6.2.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1563,
+              "EndLine": 1572
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "tinyexec@1.3.1",
+          "Name": "tinyexec",
+          "Identifier": {
+            "PURL": "pkg:npm/tinyexec@1.3.1",
+            "UID": "287f539cb37e8788"
+          },
+          "Version": "1.3.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1573,
+              "EndLine": 1582
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "tinyglobby@0.2.17",
+          "Name": "tinyglobby",
+          "Identifier": {
+            "PURL": "pkg:npm/tinyglobby@0.2.17",
+            "UID": "b44062557b4bd354"
+          },
+          "Version": "0.2.17",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "fdir@6.5.0",
+            "picomatch@4.0.7"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1583,
+              "EndLine": 1599
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "tldts@7.4.16",
+          "Name": "tldts",
+          "Identifier": {
+            "PURL": "pkg:npm/tldts@7.4.16",
+            "UID": "27f13b8ee2e81576"
+          },
+          "Version": "7.4.16",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "tldts-core@7.4.16"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1600,
+              "EndLine": 1612
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "tldts-core@7.4.16",
+          "Name": "tldts-core",
+          "Identifier": {
+            "PURL": "pkg:npm/tldts-core@7.4.16",
+            "UID": "2bf1964e272e31ea"
+          },
+          "Version": "7.4.16",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1613,
+              "EndLine": 1619
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "tough-cookie@6.0.2",
+          "Name": "tough-cookie",
+          "Identifier": {
+            "PURL": "pkg:npm/tough-cookie@6.0.2",
+            "UID": "89e680647c85d575"
+          },
+          "Version": "6.0.2",
+          "Dev": true,
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "tldts@7.4.16"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1620,
+              "EndLine": 1632
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "tr46@7.0.0",
+          "Name": "tr46",
+          "Identifier": {
+            "PURL": "pkg:npm/tr46@7.0.0",
+            "UID": "8550fb2b610549a2"
+          },
+          "Version": "7.0.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "punycode@2.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1633,
+              "EndLine": 1645
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "undici@8.14.1",
+          "Name": "undici",
+          "Identifier": {
+            "PURL": "pkg:npm/undici@8.14.1",
+            "UID": "98d6309aca99ac8"
+          },
+          "Version": "8.14.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1646,
+              "EndLine": 1655
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "w3c-xmlserializer@6.0.0",
+          "Name": "w3c-xmlserializer",
+          "Identifier": {
+            "PURL": "pkg:npm/w3c-xmlserializer@6.0.0",
+            "UID": "792890d1547cc48"
+          },
+          "Version": "6.0.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "xml-name-validator@5.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1818,
+              "EndLine": 1830
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "webidl-conversions@8.0.1",
+          "Name": "webidl-conversions",
+          "Identifier": {
+            "PURL": "pkg:npm/webidl-conversions@8.0.1",
+            "UID": "b6f258b7fe0ac3b8"
+          },
+          "Version": "8.0.1",
+          "Dev": true,
+          "Licenses": [
+            "BSD-2-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1831,
+              "EndLine": 1840
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "whatwg-mimetype@5.0.0",
+          "Name": "whatwg-mimetype",
+          "Identifier": {
+            "PURL": "pkg:npm/whatwg-mimetype@5.0.0",
+            "UID": "2ada167fcdf4bc8b"
+          },
+          "Version": "5.0.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1841,
+              "EndLine": 1850
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "whatwg-url@17.2.0",
+          "Name": "whatwg-url",
+          "Identifier": {
+            "PURL": "pkg:npm/whatwg-url@17.2.0",
+            "UID": "2df7bedc35c4336c"
+          },
+          "Version": "17.2.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@exodus/bytes@1.16.0",
+            "tr46@7.0.0",
+            "webidl-conversions@8.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1851,
+              "EndLine": 1865
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "why-is-node-running@3.2.1",
+          "Name": "why-is-node-running",
+          "Identifier": {
+            "PURL": "pkg:npm/why-is-node-running@3.2.1",
+            "UID": "2e946e7d1b138c6c"
+          },
+          "Version": "3.2.1",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1866,
+              "EndLine": 1878
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "xml-name-validator@5.0.0",
+          "Name": "xml-name-validator",
+          "Identifier": {
+            "PURL": "pkg:npm/xml-name-validator@5.0.0",
+            "UID": "b09803f6b9686cdb"
+          },
+          "Version": "5.0.0",
+          "Dev": true,
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1879,
+              "EndLine": 1888
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "xmlchars@2.2.0",
+          "Name": "xmlchars",
+          "Identifier": {
+            "PURL": "pkg:npm/xmlchars@2.2.0",
+            "UID": "42872db1523646f7"
+          },
+          "Version": "2.2.0",
+          "Dev": true,
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1889,
+              "EndLine": 1895
+            }
+          ],
+          "AnalyzedBy": "npm"
+        }
+      ]
+    }
+  ]
+}
