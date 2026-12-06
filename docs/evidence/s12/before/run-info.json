@@ -1,0 +1,51 @@
+{
+  "timestampUtc": "2026-12-06T23:09:09.6391505Z",
+  "commit": "3579c913f32fa288472b81d238c2b8afecd051ee",
+  "appBase": "http://127.0.0.1:55356",
+  "appAssemblySha256": "0B73F5487D213AB043D4F6220C5011240B86AE16EDF9DDDF26659C08736FBDE9",
+  "dotnetSdk": "10.0.401",
+  "zapVersion": "2.17.1",
+  "zapAddonsSha256": {
+    "network-beta-0.33.0.zap": "383F816FD5663D359F7BBDE662F9A4AAF3FC9DE8C59053A4ABF7551E3A87D56F",
+    "database-alpha-0.9.0.zap": "4C58CA142288D9DDC6AE3FD8FE6815E3894462BAE67EB0776E540A2D9DDAF87D",
+    "commonlib-release-1.44.0.zap": "6450205E07248C20E9C8DE185268CF1CD571F3CEC7F7C0E5D10178B2126834F9",
+    "callhome-release-0.23.0.zap": "EADEBD4AE60C1865F6811A276A643EBE954328E2E903447BF460D8B3EF691D7F",
+    "pscan-alpha-0.6.0.zap": "269FF66F0D8A8012F156E90E13238606A8D503B99521170649B62C9AA7295927",
+    "pscanrules-release-79.zap": "824545A0C66BB0525F614153E6AEE80ED10AE6A133D1624DEDDF85C219F6BA2D"
+  },
+  "zapJarSha256": "6592D3A4FA08069326F2B3C79949BD8230E64C76B8DDAF3B4CBD9D4C3DA8F267",
+  "manual": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200,
+      "nosniff": "nosniff",
+      "server": "Kestrel"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tasks/1",
+      "status": 401,
+      "nosniff": "nosniff",
+      "server": "Kestrel"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tasks/1",
+      "status": 200,
+      "nosniff": "nosniff",
+      "server": "Kestrel"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tasks/3",
+      "status": 404,
+      "nosniff": "nosniff",
+      "server": "Kestrel"
+    }
+  ],
+  "reportsSha256": {
+    "anonymous.json": "659EBF7A90B338F51D99F03F8C1EEE0A1673925DD60E6F546B091ED9F80824D0",
+    "authenticated.json": "A0F8CD43A717DD7358FAF0FD059743FF01987BDABEAFAD97AF4DB67EB8FB36EC"
+  }
+}
