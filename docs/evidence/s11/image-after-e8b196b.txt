@@ -1,0 +1,7 @@
+checked_commit=e8b196bc56a179e9bc2d255e31dd480f68090c35
+working_tree_changes=0
+trivy_image=aquasec/trivy:0.76.2@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb
+syft_image=anchore/syft:v1.57.1@sha256:03215d0e98b661d0ecbc8575dbc14d65be1743b5de5df6410aecb7e80f95b060
+checked_at_utc=2026-12-05T19:40:47Z
+image_id=sha256:d95b56ff9105127fe51ad791787aae74301837b666c85baca2c5b2b39290dd02
+completed=yes
