@@ -11,9 +11,9 @@ public static class TaskEndpoints
     public static void MapTaskEndpoints(this WebApplication app)
     {
         var api = app.MapGroup("/api").RequireAuthorization();
-        api.MapGet("/teams/{teamId:int}/tasks", ListAsync);
-        api.MapGet("/tasks/{taskId:int}", GetAsync);
-        api.MapPost("/teams/{teamId:int}/tasks", CreateAsync);
+        api.MapGet("/teams/{teamId:int}/tasks", (int teamId, ClaimsPrincipal user, TeamAccessService access, CancellationToken cancellation) => ListAsync(teamId, user, access, cancellation));
+        api.MapGet("/tasks/{taskId:int}", (int taskId, ClaimsPrincipal user, TeamAccessService access, CancellationToken cancellation) => GetAsync(taskId, user, access, cancellation));
+        api.MapPost("/teams/{teamId:int}/tasks", (int teamId, CreateTaskRequest request, ClaimsPrincipal user, TeamAccessService access, AppDbContext db, CancellationToken cancellation) => CreateAsync(teamId, request, user, access, db, cancellation));
         api.MapPost("/tasks/{taskId:int}/submissions", WorkflowEndpoints.SubmitAsync);
         api.MapPost("/tasks/{taskId:int}/decisions", WorkflowEndpoints.DecideAsync);
     }
