@@ -1,0 +1,45 @@
+{
+  "mode": "authenticated",
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200,
+      "nosniff": "nosniff",
+      "server": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/teams/1/tasks",
+      "status": 200,
+      "nosniff": "nosniff",
+      "server": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/tasks/1",
+      "status": 200,
+      "nosniff": "nosniff",
+      "server": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/tasks/3",
+      "status": 404,
+      "nosniff": "nosniff",
+      "server": ""
+    }
+  ],
+  "zapUrls": [
+    "http://127.0.0.1:55397",
+    "http://127.0.0.1:55397/api",
+    "http://127.0.0.1:55397/api/tasks",
+    "http://127.0.0.1:55397/api/tasks/1",
+    "http://127.0.0.1:55397/api/tasks/3",
+    "http://127.0.0.1:55397/api/teams",
+    "http://127.0.0.1:55397/api/teams/1",
+    "http://127.0.0.1:55397/api/teams/1/tasks",
+    "http://127.0.0.1:55397/health"
+  ],
+  "alerts": []
+}
