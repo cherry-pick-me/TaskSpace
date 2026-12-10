@@ -37,7 +37,12 @@ docker run --rm --mount "type=bind,src=$PWD,dst=/src,readonly" \
 docker run --rm --mount "type=volume,src=$cache,dst=/cache" "$trivy" \
   --cache-dir /cache version --format json > "$report_dir/trivy-version.json"
 
-docker build -t "$image" .
+# Resolve the release tag once and build against the digest recorded for this run.
+runtime_ref=$(sed -n 's/^ARG RUNTIME_BASE=//p' Dockerfile)
+docker pull --platform linux/amd64 "$runtime_ref"
+runtime_digest=$(docker image inspect -f '{{index .RepoDigests 0}}' "$runtime_ref")
+printf 'runtime_base=%s\n' "$runtime_digest" >> "$report_dir/run-info.txt"
+docker build --platform linux/amd64 --no-cache --build-arg "RUNTIME_BASE=$runtime_digest" -t "$image" .
 printf 'image_id=%s\n' "$(docker image inspect --format '{{.Id}}' "$image")" >> "$report_dir/run-info.txt"
 docker image save --output "$scratch/image.tar" "$image"
 
