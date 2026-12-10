@@ -48,3 +48,4 @@ check /api/tasks/1 401
 token=$(curl -fsS --max-time 10 -H 'Content-Type: application/json' --data '{"username":"alice","password":"Study123!"}' "$base/api/auth/login" | jq -er '.token | strings | select(length > 0)')
 check /api/tasks/1 200 -H "Authorization: Bearer $token"
 echo 'completed=yes' >> "$report"
+bash scripts/ek3-passive.sh "$base" "$reports"
