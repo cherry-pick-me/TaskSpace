@@ -1,5 +1,17 @@
 # ЕК3 — индекс свидетельств TaskSpace
 
+**Кандидат f876b1919d05f0483da886facd9340618f4cf629.** [Архив проверки нового образа](evidence/ek3/f876b19/s11-security-reports.zip), SHA-256 `c4acd6e5fc4d25a06586ace08027761b0f2532f9dfc794f50eaedd059a284e59`. Предоставленные командой запуски: [48631322167](https://github.com/cherry-pick-me/TaskSpace/actions/runs/48631322167), [48631320940](https://github.com/cherry-pick-me/TaskSpace/actions/runs/48631320940), [48631321003](https://github.com/cherry-pick-me/TaskSpace/actions/runs/48631321003).
+
+| Свойство | Что открыть и сверить |
+| --- | --- |
+| Исправление рантайма и операционной системы | В image.cdx.json оба рантайма версии 10.0.16, всего 3765 компонентов. В image-review.json отсутствуют все 29 прежних исправимых записей. Сопоставление image-scan.json двух кандидатов по пакету и CVE даёт 29 исчезнувших пар, 45 сохранившихся и 0 новых. |
+| Проверка именно поставляемого образа | В run-info.txt и compose-runtime.txt указан SHA кандидата. Image ID совпадает с Metadata.ImageID в image-scan.json. Конфигурация и отдельный том сохранены, фактические ответы 200/401/200. |
+| Доступ на обновлённом HTTP-стеке | dast-http.txt: здоровье 200, задача без токена 401, своя задача 200, чужая 404. Пассивный ZAP 2.17.1, dast-alerts.json пуст. |
+| Секреты и зависимости | gitleaks-history.json содержит три известных совпадения. Повторный запуск ek3-review-hashes.py на этом файле подтвердил все три хеша. В source-sca.json 0 уязвимостей. |
+| Автотесты и CodeQL | Локальные test-results.zip и codeql-csharp-sarif.zip относятся к предыдущей подборке. Команда `git diff ebf5f6d f876b19 -- src web tests global.json TaskSpace.slnx .github/workflows/ci.yml .github/workflows/codeql.yml` даёт пустой diff. Для этих объектов использованы прежние результаты ниже. Они не подтверждают повтор полного набора внутри нового контейнера. |
+
+## Предыдущий кандидат ebf5f6d
+
 Проверенный кандидат — `ebf5f6d7a77d20716b34fdcefbbf175db57d4f1a`. Архивы ниже сохранены в репозитории в исходном виде. Ссылки команды на запуски от 10 декабря: [48626506366](https://github.com/cherry-pick-me/TaskSpace/actions/runs/48626506366), [48626506368](https://github.com/cherry-pick-me/TaskSpace/actions/runs/48626506368), [48626506476](https://github.com/cherry-pick-me/TaskSpace/actions/runs/48626506476).
 
 | Свидетельство | Файл и проверенный результат |
