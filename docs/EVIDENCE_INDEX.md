@@ -1,4 +1,17 @@
-# S13 — индекс свидетельств TaskSpace
+# ЕК3 — индекс свидетельств TaskSpace
+
+Проверенный кандидат — `ebf5f6d7a77d20716b34fdcefbbf175db57d4f1a`. Архивы ниже сохранены в репозитории в исходном виде. Ссылки команды на запуски от 10 декабря: [48626506366](https://github.com/cherry-pick-me/TaskSpace/actions/runs/48626506366), [48626506368](https://github.com/cherry-pick-me/TaskSpace/actions/runs/48626506368), [48626506476](https://github.com/cherry-pick-me/TaskSpace/actions/runs/48626506476).
+
+| Свидетельство | Файл и проверенный результат |
+| --- | --- |
+| E-01, E-02 · [тесты](evidence/ek3/test-results.zip) | `commit.txt` содержит SHA кандидата. В `taskspace.trx` прошли 113/113, в `web.xml` — 6/6. В отдельном `r1-r2.trx` прошёл тест устаревшего решения R1 после повторной сдачи R2. |
+| E-03 · [пассивный DAST](evidence/s13/dast/run-info.json) | Результат перенесён с `576570f`: git diff между версиями пуст для src, web, tests, Dockerfile и compose.yaml. DAST проверял непосредственно запущенный API. Граница контейнера отдельно проверена в E-07. |
+| E-04 · [CodeQL](evidence/ek3/codeql-csharp-sarif.zip) | В `csharp.sarif` анализ завершился успешно, 0 результатов и 0 уведомлений об ошибках. Внутри SARIF отсутствует поле versionControlProvenance. Привязка опирается на комплект запуска, предоставленный командой. |
+| E-05, E-06 · [поиск секретов, SCA и SBOM](evidence/ek3/s11-security-reports.zip) | Все три записи Gitleaks сверены по коммиту, файлу, строке и SHA-256 соответствующего authenticated.json (S12 до/после и S13). В source-sca.json 0 уязвимостей, в image.cdx.json 3765 компонентов. |
+| E-07 · [сканирование и запуск](evidence/ek3/s11-security-reports.zip) | run-info.txt, image-scan.json и compose-runtime.txt указывают один Image ID. В отчёте Trivy 6 High, 63 Medium, 5 Low и 0 Critical. Конфигурация Compose сохранена в compose-config.yaml. Протокол содержит UID 1654, отдельный том, loopback, ответы 200/401/200 и completed=yes. |
+
+## Исторический индекс S13
+
 
 Снимок — `576570f9060589c400d3e5e7ddc528b2b952bb4f`. [Решение и критерий](RELEASE_DECISION.md) · [Реестр](FINDINGS_REGISTER.md). Ссылки на Actions ведут к запускам события push для этого коммита. Артефакты CI требуют входа в GitHub и имеют срок хранения; контрольные суммы и итоговые наблюдения приведены в [локальной сводке](evidence/s13/ci-summary.md).
 
